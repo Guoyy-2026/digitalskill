@@ -1,0 +1,12 @@
+vegan_version=2.7.8
+input_file=C:/Users/116机房教师端/Desktop/Skill/soil_tree_nutrient_demo/data/dune_skill_workflow_demo.csv
+sample_column=sample_id
+soil_columns=A1
+tree_columns=Achimill,Agrostol,Airaprae,Alopgeni,Anthodor,Bellpere,Bromhord,Chenalbu,Cirsarve,Comapalu,Eleopalu,Elymrepe,Empenigr,Hyporadi,Juncarti,Juncbufo,Lolipere,Planlanc,Poaprat,Poatriv,Ranuflam,Rumeacet,Sagiproc,Salirepe,Scorautu,Trifprat,Trifrepe,Vicilath,Bracruta,Callcusp
+covariate_columns=Moisture,Use,Manure
+group_column=Management
+strata_column=
+distance=robust.aitchison
+tree_transformation=rclr
+permutations=999
+random_seed=20261214

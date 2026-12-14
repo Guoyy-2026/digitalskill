@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>2026-12-14 土壤与树体养分分析工作笔记</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="data:text/css,%3Aroot%20%7B%0A%2D%2Dink%3A%20%2317212b%3B%0A%2D%2Dmuted%3A%20%2352616f%3B%0A%2D%2Dline%3A%20%23d7e0e7%3B%0A%2D%2Dpaper%3A%20%23ffffff%3B%0A%2D%2Dcanvas%3A%20%23eef3f6%3B%0A%2D%2Daccent%3A%20%23176b87%3B%0A%2D%2Daccent%2Dsoft%3A%20%23e7f4f8%3B%0A%2D%2Dwarning%3A%20%238a4f12%3B%0A%2D%2Dwarning%2Dsoft%3A%20%23fff5df%3B%0A%7D%0Ahtml%20%7B%0Abackground%3A%20var%28%2D%2Dcanvas%29%3B%0Acolor%3A%20var%28%2D%2Dink%29%3B%0Afont%2Dsize%3A%2016px%3B%0A%7D%0Abody%20%7B%0Abox%2Dsizing%3A%20border%2Dbox%3B%0Amax%2Dwidth%3A%201120px%3B%0Amargin%3A%202rem%20auto%204rem%3B%0Apadding%3A%203rem%20clamp%281%2E25rem%2C%204vw%2C%204rem%29%3B%0Abackground%3A%20var%28%2D%2Dpaper%29%3B%0Aborder%2Dtop%3A%206px%20solid%20var%28%2D%2Daccent%29%3B%0Abox%2Dshadow%3A%200%2016px%2048px%20rgba%2817%2C%2038%2C%2051%2C%200%2E11%29%3B%0Afont%2Dfamily%3A%20%22Noto%20Sans%20CJK%20SC%22%2C%20%22Microsoft%20YaHei%22%2C%20%22PingFang%20SC%22%2C%20system%2Dui%2C%20sans%2Dserif%3B%0Aline%2Dheight%3A%201%2E75%3B%0A%7D%0Ah1%2C%20h2%2C%20h3%20%7B%0Acolor%3A%20%2312384a%3B%0Aline%2Dheight%3A%201%2E35%3B%0Ascroll%2Dmargin%2Dtop%3A%201rem%3B%0A%7D%0Ah1%20%7B%0Amargin%2Dtop%3A%200%3B%0Apadding%2Dbottom%3A%200%2E8rem%3B%0Aborder%2Dbottom%3A%202px%20solid%20var%28%2D%2Dline%29%3B%0Afont%2Dsize%3A%202%2E15rem%3B%0A%7D%0Ah2%20%7B%0Amargin%2Dtop%3A%203rem%3B%0Apadding%2Dbottom%3A%200%2E35rem%3B%0Aborder%2Dbottom%3A%201px%20solid%20var%28%2D%2Dline%29%3B%0Afont%2Dsize%3A%201%2E55rem%3B%0A%7D%0Ah3%20%7B%0Amargin%2Dtop%3A%202rem%3B%0Afont%2Dsize%3A%201%2E2rem%3B%0A%7D%0Aa%20%7B%0Acolor%3A%20var%28%2D%2Daccent%29%3B%0Atext%2Dunderline%2Doffset%3A%200%2E18em%3B%0A%7D%0Acode%20%7B%0Apadding%3A%200%2E12em%200%2E35em%3B%0Aborder%2Dradius%3A%204px%3B%0Abackground%3A%20%23eef2f5%3B%0Afont%2Dfamily%3A%20%22Cascadia%20Mono%22%2C%20Consolas%2C%20monospace%3B%0A%7D%0Ablockquote%20%7B%0Amargin%2Dleft%3A%200%3B%0Apadding%3A%200%2E7rem%201rem%3B%0Aborder%2Dleft%3A%204px%20solid%20var%28%2D%2Daccent%29%3B%0Abackground%3A%20var%28%2D%2Daccent%2Dsoft%29%3B%0A%7D%0Atable%20%7B%0Awidth%3A%20100%25%3B%0Amargin%3A%201%2E25rem%200%201%2E75rem%3B%0Aborder%2Dcollapse%3A%20collapse%3B%0Afont%2Dsize%3A%200%2E95rem%3B%0A%7D%0Ath%2C%20td%20%7B%0Apadding%3A%200%2E7rem%200%2E8rem%3B%0Aborder%3A%201px%20solid%20var%28%2D%2Dline%29%3B%0Atext%2Dalign%3A%20left%3B%0Avertical%2Dalign%3A%20top%3B%0A%7D%0Ath%20%7B%0Abackground%3A%20%23e8f0f4%3B%0Acolor%3A%20%2312384a%3B%0A%7D%0Atr%3Anth%2Dchild%28even%29%20td%20%7B%0Abackground%3A%20%23fafcfd%3B%0A%7D%0Aimg%20%7B%0Adisplay%3A%20block%3B%0Amax%2Dwidth%3A%20100%25%3B%0Aheight%3A%20auto%3B%0Amargin%3A%201rem%20auto%202rem%3B%0Aborder%3A%201px%20solid%20var%28%2D%2Dline%29%3B%0Aborder%2Dradius%3A%208px%3B%0Abackground%3A%20%23fff%3B%0Abox%2Dshadow%3A%200%205px%2018px%20rgba%2824%2C%2052%2C%2068%2C%200%2E08%29%3B%0A%7D%0Anav%23TOC%20%7B%0Amargin%3A%201%2E5rem%200%202%2E5rem%3B%0Apadding%3A%201%2E1rem%201%2E4rem%3B%0Aborder%3A%201px%20solid%20var%28%2D%2Dline%29%3B%0Aborder%2Dradius%3A%208px%3B%0Abackground%3A%20%23f7fafb%3B%0A%7D%0Anav%23TOC%20ul%20%7B%0Amargin%2Dbottom%3A%200%3B%0A%7D%0Ali%20%7B%0Amargin%3A%200%2E32rem%200%3B%0A%7D%0A%40media%20%28max%2Dwidth%3A%20720px%29%20%7B%0Abody%20%7B%0Amargin%3A%200%3B%0Apadding%3A%201%2E4rem%201rem%202rem%3B%0Abox%2Dshadow%3A%20none%3B%0A%7D%0Ah1%20%7B%0Afont%2Dsize%3A%201%2E7rem%3B%0A%7D%0Atable%20%7B%0Adisplay%3A%20block%3B%0Aoverflow%2Dx%3A%20auto%3B%0A%7D%0A%7D%0A%40media%20print%20%7B%0Ahtml%20%7B%0Abackground%3A%20%23fff%3B%0A%7D%0Abody%20%7B%0Amax%2Dwidth%3A%20none%3B%0Amargin%3A%200%3B%0Apadding%3A%200%3B%0Abox%2Dshadow%3A%20none%3B%0A%7D%0Aimg%20%7B%0Abreak%2Dinside%3A%20avoid%3B%0Abox%2Dshadow%3A%20none%3B%0A%7D%0A%7D%0A" />
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#2026-12-14-工作笔记土壤与树体养分分析技能">2026-12-14 工作笔记：土壤与树体养分分析技能</a>
+<ul>
+<li><a href="#1-今日目标">1. 今日目标</a></li>
+<li><a href="#2-资料与方法学结论">2. 资料与方法学结论</a>
+<ul>
+<li><a href="#区域和芒果营养诊断资料">区域和芒果营养诊断资料</a></li>
+<li><a href="#采样检测和数据管理">采样、检测和数据管理</a></li>
+<li><a href="#统计与可重复分析">统计与可重复分析</a></li>
+</ul></li>
+<li><a href="#3-已创建并验证的-codex-技能">3. 已创建并验证的 Codex 技能</a></li>
+<li><a href="#4-官方文档与示例数据">4. 官方文档与示例数据</a></li>
+<li><a href="#5-完整分析流程结果">5. 完整分析流程结果</a>
+<ul>
+<li><a href="#预处理和数据探索">预处理和数据探索</a></li>
+<li><a href="#约束排序">约束排序</a></li>
+<li><a href="#management-分组">Management 分组</a></li>
+<li><a href="#变异分解">变异分解</a></li>
+<li><a href="#排序空间环境关联">排序空间环境关联</a></li>
+</ul></li>
+<li><a href="#6-官方文档复现比较">6. 官方文档复现比较</a>
+<ul>
+<li><a href="#已知版本差异">已知版本差异</a></li>
+</ul></li>
+<li><a href="#7-有证据支持的演示结论">7. 有证据支持的演示结论</a></li>
+<li><a href="#8-不能支持的结论">8. 不能支持的结论</a></li>
+<li><a href="#9-报告和证据文件">9. 报告和证据文件</a></li>
+<li><a href="#10-本次修复">10. 本次修复</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="2026-12-14-工作笔记土壤与树体养分分析技能">2026-12-14 工作笔记：土壤与树体养分分析技能</h1>
+<h2 id="1-今日目标">1. 今日目标</h2>
+<p>围绕云南怒江流域芒果土壤与树体养分数据分析，整理方法学资源，创建可复用的 Codex 技能，并在没有真实项目数据的情况下，使用 <code>vegan</code> 官方示例数据完成整套演示流程和官方复现验证。</p>
+<p>本日成果最终部署在仓库根目录：</p>
+<ul>
+<li>技能入口：<a href="../../SKILL.md">SKILL.md</a></li>
+<li>完整工作流说明：<a href="../../references/workflow.md">references/workflow.md</a></li>
+<li>官方方法映射：<a href="../../references/vegan-official-method-map.md">references/vegan-official-method-map.md</a></li>
+<li>一键分析脚本：<a href="../../scripts/analyze_nutrients.R">scripts/analyze_nutrients.R</a></li>
+<li>官方示例验证脚本：<a href="../../scripts/verify_vegan_examples.R">scripts/verify_vegan_examples.R</a></li>
+</ul>
+<h2 id="2-资料与方法学结论">2. 资料与方法学结论</h2>
+<h3 id="区域和芒果营养诊断资料">区域和芒果营养诊断资料</h3>
+<ul>
+<li><code>T/YNRZ 010—2022《怒江流域芒果栽培技术规程》</code>：适合提供怒江流域的种植、土壤和水肥管理背景，但不能代替检测标准和区域营养标准。</li>
+<li>康专苗等，2017，《帕拉英达芒果叶片养分变化规律及营养诊断》：云南保山连续三年数据，提出在当地每年 1 月采集第 1 蓬叶进行营养诊断，并给出 N、P、K、Ca、Mg、S 的参考范围。其采样时期设计值得借鉴，但不能不加验证地移植到其他品种或海拔。</li>
+<li>黄超等，2022，<code>Nutritional Diagnosis of the Mineral Elements in Tainong Mango Leaves during Flowering in Karst Areas</code>：同时分析土壤和叶片，比较 DRIS、M-DRIS 和 DOP，是土壤—叶片联合诊断的实用范例。</li>
+<li>Walworth &amp; Sumner，1987；Parent &amp; Dafir，1992；Parent 等，2013、2019、2025：构成 DRIS、CND、clr/ilr 和组成数据分析的核心方法学文献链。</li>
+<li>Politi 等，2013；Tullio &amp; Rozane，2022：提供芒果 DRIS 与 CND 比较及区域标准建立与验证的直接案例。</li>
+</ul>
+<h3 id="采样检测和数据管理">采样、检测和数据管理</h3>
+<ul>
+<li><code>GB/T 36197—2018</code>：土壤采样技术指南。</li>
+<li>第三次全国土壤普查技术规程规范（修订版）：包括外业调查、样品制备与检测、全程质量控制、数据库和专题图编制。</li>
+<li><code>LY/T 1268—2026</code>：森林植物及凋落物化学指标测定，2026 年实施并替代多项 1999 年旧标准。</li>
+<li>FAO《植物营养分析实验室指南》和 GLOSOLAN SOP：适合构建样品前处理、分析和 QA/QC 记录。</li>
+<li>Springer Nature 的 ICP 多元素植物组织分析 protocol：适合 ICP-OES/ICP-MS 消解和多元素测定。</li>
+</ul>
+<h3 id="统计与可重复分析">统计与可重复分析</h3>
+<ul>
+<li>Zuur 等，2010：数据探索 protocol，用于检查缺失、离群值、共线性、方差异质和变量关系。</li>
+<li>Harrison 等，2018：混合效应模型与多模型推断，用于处理果园、树、年份和重复采样造成的嵌套结构。</li>
+<li>组成数据应进行 clr/ilr 或稳健 Aitchison 分析，避免直接对原始多元素浓度做普通 PCA/相关而产生伪相关。</li>
+<li>DRIS/CND 的参照群体必须按品种、生育期、树龄、管理方式和区域高产园重新建立；其他产区的适宜范围不能直接照搬。</li>
+</ul>
+<h2 id="3-已创建并验证的-codex-技能">3. 已创建并验证的 Codex 技能</h2>
+<p>技能名称：<code>soil-tree-nutrient-analysis</code></p>
+<p>个人安装位置：</p>
+<p><code>C:\Users\116机房教师端\.codex\skills\soil-tree-nutrient-analysis</code></p>
+<p>覆盖流程：</p>
+<ol type="1">
+<li>样本 ID、单位、分类变量和数值变量检查。</li>
+<li>缺失、零值、负值、常量列和样本自由度审计。</li>
+<li><code>rclr</code> 稳健中心对数比转换。</li>
+<li>稳健 Aitchison 距离。</li>
+<li>PCA、约束 RDA、环境变量拟合。</li>
+<li>PERMANOVA 与组内离散度检验。</li>
+<li>土壤和协变量块的调整变异分解。</li>
+<li>排序图、碎石图、箱线图和离散度图。</li>
+<li>自动生成清洗审计、结果表、RDS 对象和受限研究结论。</li>
+</ol>
+<p>重要边界：<code>vegan</code> 不提供 DRIS、CND、临界营养范围或施肥推荐。技能会明确禁止把排序结果直接解释为养分缺乏、过量或因果效应。</p>
+<h2 id="4-官方文档与示例数据">4. 官方文档与示例数据</h2>
+<ul>
+<li><code>vegan</code> 文档网站：<a href="https://vegandevs.github.io/vegan/">https://vegandevs.github.io/vegan/</a></li>
+<li>GitHub 源码：<a href="https://github.com/vegandevs/vegan">https://github.com/vegandevs/vegan</a></li>
+<li>克隆的 <code>gh-pages</code> 文档提交：<code>67dddb1721ccdb59216794dec0d8312c886e77a2</code></li>
+<li>对应开发源码提交：<code>29d863aa0995c0d563dabffd55a72d1dffe5044d</code></li>
+<li>本地实际执行版本：CRAN <code>vegan 2.7-8</code></li>
+</ul>
+<p>由于当前项目没有真实芒果数据，演示使用：</p>
+<ul>
+<li><code>dune</code>：20 个样地、30 个物种的覆盖度矩阵，仅作为多变量响应矩阵的结构替代物。</li>
+<li><code>dune.env</code>：A1 土层厚度、Moisture、Management、Use、Manure。</li>
+<li><code>varespec</code> 和 <code>varechem</code>：官方组成转换、CCA 和环境拟合示例。</li>
+<li><code>mite</code>、<code>mite.env</code>、<code>mite.pcnm</code>：官方变异分解示例。</li>
+</ul>
+<p><code>dune</code> 不是树体养分数据，因此演示结果不能解释为芒果营养诊断结论。</p>
+<h2 id="5-完整分析流程结果">5. 完整分析流程结果</h2>
+<h3 id="预处理和数据探索">预处理和数据探索</h3>
+<ul>
+<li>20 个完整样本，0 个剔除。</li>
+<li>响应矩阵 30 列、600 个单元，其中 403 个零值（67.17%）。</li>
+<li>使用 <code>decostand(method = &quot;rclr&quot;, impute = TRUE)</code>。</li>
+<li>使用 <code>vegdist(method = &quot;robust.aitchison&quot;)</code>。</li>
+<li>随机种子：20261214；置换次数：999。</li>
+<li>PCA：PC1 解释 55.43%，PC2 解释 26.63%，累计 82.06%。</li>
+<li>稳健 Aitchison 距离与“rclr + 欧氏距离”的最大绝对差为 0。</li>
+</ul>
+<h3 id="约束排序">约束排序</h3>
+<p>约束变量：A1、Moisture、Use、Manure。</p>
+<ul>
+<li>整体约束 RDA：调整 R² = 0.3800，F = 2.1645，p = 0.0350。</li>
+<li>Moisture：F = 2.9410，p = 0.0230。</li>
+<li>A1：F = 0.5897，p = 0.6090。</li>
+<li>Use：F = 0.3839，p = 0.8970。</li>
+<li>Manure：F = 1.5299，p = 0.1830。</li>
+</ul>
+<h3 id="management-分组">Management 分组</h3>
+<ul>
+<li>PERMANOVA：F = 2.3528，R² = 0.3061，p = 0.0400。</li>
+<li>组内离散度检验：p = 0.1020。</li>
+<li>当前结果支持 Management 分组与多变量响应中心相关；没有明显离散度差异证据。</li>
+</ul>
+<h3 id="变异分解">变异分解</h3>
+<ul>
+<li>A1 调整唯一解释：-2.54%。负值表示惩罚模型复杂度后没有可辨识的独立增量贡献，不能改写为正效应。</li>
+<li>Moisture/Use/Manure 协变量块调整唯一解释：25.27%。</li>
+<li>两块共享调整解释：15.27%。</li>
+<li>残差：62.00%。</li>
+</ul>
+<h3 id="排序空间环境关联">排序空间环境关联</h3>
+<p>经 Benjamini-Hochberg 多重校正：</p>
+<table>
+<thead>
+<tr class="header">
+<th>变量</th>
+<th style="text-align: right;">R²</th>
+<th style="text-align: right;">原始 p</th>
+<th style="text-align: right;">BH 调整 p</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Moisture</td>
+<td style="text-align: right;">0.38765</td>
+<td style="text-align: right;">0.009</td>
+<td style="text-align: right;">0.024</td>
+</tr>
+<tr class="even">
+<td>A1</td>
+<td style="text-align: right;">0.36917</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: right;">0.024</td>
+</tr>
+<tr class="odd">
+<td>Manure</td>
+<td style="text-align: right;">0.19208</td>
+<td style="text-align: right;">0.559</td>
+<td style="text-align: right;">0.631</td>
+</tr>
+<tr class="even">
+<td>Use</td>
+<td style="text-align: right;">0.07192</td>
+<td style="text-align: right;">0.631</td>
+<td style="text-align: right;">0.631</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-官方文档复现比较">6. 官方文档复现比较</h2>
+<p>完整报告：<a href="analysis/official_reproduction/official_reproduction_report.md">analysis/official_reproduction/official_reproduction_report.md</a></p>
+<p>比较结果：</p>
+<ul>
+<li>30 项与官方保存输出可比较的确定性指标全部通过。</li>
+<li>0 项失败。</li>
+<li>4/4 项固定种子重复运行完全一致。</li>
+<li><code>adonis2</code>、<code>betadisper</code>、<code>varpart</code> 的平方和、R²、F、距离和调整解释比例与官方结果一致。</li>
+</ul>
+<h3 id="已知版本差异">已知版本差异</h3>
+<ol type="1">
+<li>克隆文档对应开发版 <code>vegan 2.8-0</code>，本地实际执行的是 CRAN <code>2.7-8</code>。</li>
+<li>CCA 的显示汇总值一致，但首个非约束特征值在开发文档中为 0.3834，在 2.7-8 中为 0.2758。该差异以 <code>VERSION_DIFFERENCE</code> 明确保留，没有伪装成通过。</li>
+<li>稳定版 <code>adonis2()</code> 默认输出整体模型，复现时显式指定 <code>by = &quot;terms&quot;</code>，从而与开发文档中的逐项表一致。</li>
+<li>官方保存输出没有记录随机种子，因此历史置换 p 值不能逐位比较；固定种子后重复运行完全一致。</li>
+</ol>
+<h2 id="7-有证据支持的演示结论">7. 有证据支持的演示结论</h2>
+<ol type="1">
+<li>官方组成转换、稳健 Aitchison 距离和变异分解流程能够被复现。</li>
+<li>Management 与演示响应矩阵的多变量中心相关。</li>
+<li>Moisture 具有约束 RDA 边际关联，并和 A1 在 PCA 排序空间中相关。</li>
+<li>Moisture/Use/Manure 协变量块提供了调整后的独立解释；A1 单独没有可辨识增量贡献。</li>
+<li>上述结论仅属于软件示例数据，不能转换为芒果营养或施肥结论。</li>
+</ol>
+<h2 id="8-不能支持的结论">8. 不能支持的结论</h2>
+<ul>
+<li>不能判断芒果元素缺乏、过量或限制顺序。</li>
+<li>不能给出施肥量。</li>
+<li>不能把排序或 PERMANOVA 关联解释为因果效应。</li>
+<li>不能把 <code>dune</code> 物种覆盖度结果写成树体养分结果。</li>
+<li>不能声称 <code>vegan</code> 原生提供 DRIS/CND。</li>
+</ul>
+<h2 id="9-报告和证据文件">9. 报告和证据文件</h2>
+<ul>
+<li>中文总报告：<a href="analysis/final_report.md">analysis/final_report.md</a></li>
+<li>自包含 HTML 报告：<a href="analysis/final_report.html">analysis/final_report.html</a></li>
+<li>技能原始输出：<a href="analysis/skill_workflow_results/nutrient_run_20261214_172040/analysis_report.md">analysis/skill_workflow_results/nutrient_run_20261214_172040/analysis_report.md</a></li>
+<li>官方复现对比表：<a href="analysis/official_reproduction/official_example_comparison.csv">analysis/official_reproduction/official_example_comparison.csv</a></li>
+<li>固定种子重复性表：<a href="analysis/official_reproduction/fixed_seed_reproducibility.csv">analysis/official_reproduction/fixed_seed_reproducibility.csv</a></li>
+<li>方法清单：<a href="analysis/skill_workflow_results/nutrient_run_20261214_172040/analysis_manifest.txt">analysis/skill_workflow_results/nutrient_run_20261214_172040/analysis_manifest.txt</a></li>
+<li>R 会话信息：<a href="analysis/skill_workflow_results/nutrient_run_20261214_172040/sessionInfo.txt">analysis/skill_workflow_results/nutrient_run_20261214_172040/sessionInfo.txt</a></li>
+</ul>
+<h2 id="10-本次修复">10. 本次修复</h2>
+<ul>
+<li>修复稳定版 <code>vegan 2.7-8</code> 单变量 <code>envfit</code> 置换 p 值没有名称时的兼容性问题。</li>
+<li>修正技能中克隆文档根目录的路径说明。</li>
+<li>上述修复已同步到个人技能目录，并随本次笔记部署到仓库。</li>
+</ul>
+</body>
+</html>

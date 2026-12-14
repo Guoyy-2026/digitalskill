@@ -6,7 +6,7 @@ Canonical sources:
 - Source: https://github.com/vegandevs/vegan
 - Cloned documentation branch: `gh-pages`
 - Cloned documentation commit: `67dddb1721ccdb59216794dec0d8312c886e77a2` (2026-12-11)
-- Local documentation root: `references/vegan-docs/vegan-gh-pages/`
+- Local documentation root: `references/vegan-docs/`
 - Development source commit reported by the `gh-pages` deployment: `29d863aa0995c0d563dabffd55a72d1dffe5044d`
 
 Open the local HTML reference for exact arguments before adapting code:

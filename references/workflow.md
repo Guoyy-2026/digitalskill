@@ -2,7 +2,7 @@
 
 ## Scope and source boundary
 
-This workflow uses the official `vegan` documentation cloned from the `gh-pages` branch at commit `67dddb1721ccdb59216794dec0d8312c886e77a2` (2026-12-11). Function behavior, accepted arguments, and example calls must be checked against `vegan-docs/vegan-gh-pages/` and the installed package help.
+This workflow uses the official `vegan` documentation cloned from the `gh-pages` branch at commit `67dddb1721ccdb59216794dec0d8312c886e77a2` (2026-12-11). Function behavior, accepted arguments, and example calls must be checked against `references/vegan-docs/` and the installed package help.
 
 `vegan` is a community-ecology package. It is appropriate for multivariate nutrient profiles, dissimilarities, ordination, permutation tests, environmental associations, and variation partitioning. It is not a nutrient-diagnosis package: DRIS, CND, critical-value norms, and fertilizer recommendations require separate validated methods and domain-specific reference populations.
 

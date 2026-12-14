@@ -1,0 +1,10 @@
+"metric","value"
+"input_rows",20
+"complete_rows",20
+"excluded_rows",0
+"soil_columns",1
+"tree_columns",30
+"usable_covariate_columns",3
+"group_levels",4
+"permutation_count",999
+"random_seed",20261214

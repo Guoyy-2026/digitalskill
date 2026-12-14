@@ -1,0 +1,5 @@
+"fraction","Df","R.squared","Adj.R.squared","Testable"
+"[a] = X1|X2",1,NA,-0.0254362891151976,TRUE
+"[b] = X2|X1",9,NA,0.25269014702523,TRUE
+"[c]",0,NA,0.15274430384545,FALSE
+"[d] = Residuals",NA,NA,0.620001838244518,FALSE

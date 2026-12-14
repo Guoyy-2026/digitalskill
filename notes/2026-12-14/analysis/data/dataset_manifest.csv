@@ -1,0 +1,5 @@
+"object","source","role_in_demo"
+"dune","vegan package built-in data","30-column multivariate response stand-in"
+"dune.env","vegan package built-in data","A1 soil-horizon thickness plus Moisture, Management, Use and Manure; numeric-looking ordinal labels have prefixes to preserve factor type in CSV"
+"varespec","vegan package built-in data","24-sample abundance matrix used by official decostand/vegdist/cca/envfit examples"
+"varechem","vegan package built-in data","24-sample environmental chemistry matrix used by official cca/envfit examples"

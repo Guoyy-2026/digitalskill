@@ -1,0 +1,5 @@
+"example","seed","repeated_identical","max_abs_difference","status","note"
+"adonis2(dune ~ Management * A1, permutations = 999)",20261214,TRUE,0,"PASS","Two runs with the same seed were compared including permutation p-values. The official saved documentation output does not state its random seed, so its Monte Carlo p-values are not expected to be bit-identical. Stable 2.7-8 defaults to the omnibus model, so by = 'terms' is supplied explicitly to match the sequential table printed in the 2.8-0 development docs."
+"permutest(betadisper(...), permutations = 99)",20261214,TRUE,0,"PASS","Two fixed-seed runs were compared including the permutation p-value."
+"cca formula example",NA,TRUE,0,"PASS","No random process is used."
+"varpart Hellinger example",NA,TRUE,0,"PASS","No random process is used."

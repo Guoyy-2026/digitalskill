@@ -145,8 +145,15 @@ extract_envfit <- function(fit) {
   if (!is.null(fit$vectors)) {
     p <- fit$vectors$pvals
     r2 <- unname(fit$vectors$r)
+    variable_names <- names(p)
+    if (length(variable_names) != length(p)) {
+      variable_names <- names(fit$vectors$r)
+    }
+    if (length(variable_names) != length(p)) {
+      variable_names <- paste0("vector_", seq_along(p))
+    }
     rows[[length(rows) + 1L]] <- data.frame(
-      variable = names(p),
+      variable = variable_names,
       type = "vector",
       r2 = as.numeric(r2),
       p_value = as.numeric(p),
@@ -156,8 +163,15 @@ extract_envfit <- function(fit) {
   if (!is.null(fit$factors)) {
     p <- fit$factors$pvals
     r2 <- unname(fit$factors$r)
+    variable_names <- names(p)
+    if (length(variable_names) != length(p)) {
+      variable_names <- names(fit$factors$r)
+    }
+    if (length(variable_names) != length(p)) {
+      variable_names <- paste0("factor_", seq_along(p))
+    }
     rows[[length(rows) + 1L]] <- data.frame(
-      variable = names(p),
+      variable = variable_names,
       type = "factor",
       r2 = as.numeric(r2),
       p_value = as.numeric(p),
