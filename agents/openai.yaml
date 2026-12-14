@@ -1,0 +1,4 @@
+interface:
+  display_name: "土壤与树体养分分析"
+  short_description: "用 vegan 完成土壤与树体养分的多变量分析、解释和可视化"
+  default_prompt: "Use $soil-tree-nutrient-analysis to analyze a paired soil and tree/leaf nutrient dataset reproducibly and report only conclusions supported by the results."
