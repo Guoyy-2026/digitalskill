@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1d3 20150301//EN" "http://jats.nlm.nih.gov/publishing/1.1d3/JATS-journalpublishing1.dtd">
+<article article-type="research-article" dtd-version="1.1d3" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<front>
+<journal-meta>
+<journal-id journal-id-type="nlm-ta">PLoS ONE</journal-id>
+<journal-id journal-id-type="publisher-id">plos</journal-id>
+<journal-id journal-id-type="pmc">plosone</journal-id>
+<journal-title-group>
+<journal-title>PLOS ONE</journal-title>
+</journal-title-group>
+<issn pub-type="epub">1932-6203</issn>
+<publisher>
+<publisher-name>Public Library of Science</publisher-name>
+<publisher-loc>San Francisco, CA USA</publisher-loc>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1371/journal.pone.0230458</article-id>
+<article-id pub-id-type="publisher-id">PONE-D-19-27444</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Research Article</subject>
+</subj-group>
+<subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Nutrition</subject><subj-group><subject>Nutrients</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Nutrition</subject><subj-group><subject>Nutrients</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Organisms</subject><subj-group><subject>Eukaryota</subject><subj-group><subject>Plants</subject><subj-group><subject>Solanum</subject><subj-group><subject>Potato</subject></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Organisms</subject><subj-group><subject>Eukaryota</subject><subj-group><subject>Plants</subject><subj-group><subject>Vegetables</subject><subj-group><subject>Potato</subject></subj-group></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Plant science</subject><subj-group><subject>Plant anatomy</subject><subj-group><subject>Tubers</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Agriculture</subject><subj-group><subject>Agrochemicals</subject><subj-group><subject>Fertilizers</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Plant science</subject><subj-group><subject>Plant anatomy</subject><subj-group><subject>Leaves</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Ecology and environmental sciences</subject><subj-group><subject>Soil science</subject><subj-group><subject>Soil perturbation</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Physical sciences</subject><subj-group><subject>Mathematics</subject><subj-group><subject>Applied mathematics</subject><subj-group><subject>Algorithms</subject><subj-group><subject>Machine learning algorithms</subject></subj-group></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Research and analysis methods</subject><subj-group><subject>Simulation and modeling</subject><subj-group><subject>Algorithms</subject><subj-group><subject>Machine learning algorithms</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Computer and information sciences</subject><subj-group><subject>Artificial intelligence</subject><subj-group><subject>Machine learning</subject><subj-group><subject>Machine learning algorithms</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Biology and life sciences</subject><subj-group><subject>Agriculture</subject><subj-group><subject>Crop science</subject><subj-group><subject>Crops</subject><subj-group><subject>Vegetable crops</subject></subj-group></subj-group></subj-group></subj-group></subj-group></article-categories>
+<title-group>
+<article-title>Cultivar-specific nutritional status of potato (<italic>Solanum tuberosum</italic> L.) crops</article-title>
+<alt-title alt-title-type="running-head">Nutrient status diagnosis of potato crops</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Coulibali</surname>
+<given-names>Zonlehoua</given-names>
+</name>
+<role content-type="http://credit.casrai.org/">Data curation</role>
+<role content-type="http://credit.casrai.org/">Formal analysis</role>
+<role content-type="http://credit.casrai.org/">Investigation</role>
+<role content-type="http://credit.casrai.org/">Methodology</role>
+<role content-type="http://credit.casrai.org/">Software</role>
+<role content-type="http://credit.casrai.org/">Validation</role>
+<role content-type="http://credit.casrai.org/">Visualization</role>
+<role content-type="http://credit.casrai.org/">Writing – original draft</role>
+<role content-type="http://credit.casrai.org/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Cambouris</surname>
+<given-names>Athyna Nancy</given-names>
+</name>
+<role content-type="http://credit.casrai.org/">Supervision</role>
+<role content-type="http://credit.casrai.org/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff002"><sup>2</sup></xref>
+</contrib>
+<contrib contrib-type="author" corresp="yes" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">http://orcid.org/0000-0003-1679-2287</contrib-id>
+<name name-style="western">
+<surname>Parent</surname>
+<given-names>Serge-Étienne</given-names>
+</name>
+<role content-type="http://credit.casrai.org/">Conceptualization</role>
+<role content-type="http://credit.casrai.org/">Data curation</role>
+<role content-type="http://credit.casrai.org/">Formal analysis</role>
+<role content-type="http://credit.casrai.org/">Investigation</role>
+<role content-type="http://credit.casrai.org/">Methodology</role>
+<role content-type="http://credit.casrai.org/">Project administration</role>
+<role content-type="http://credit.casrai.org/">Software</role>
+<role content-type="http://credit.casrai.org/">Supervision</role>
+<role content-type="http://credit.casrai.org/">Validation</role>
+<role content-type="http://credit.casrai.org/">Visualization</role>
+<role content-type="http://credit.casrai.org/">Writing – original draft</role>
+<role content-type="http://credit.casrai.org/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+<xref ref-type="corresp" rid="cor001">*</xref>
+</contrib>
+</contrib-group>
+<aff id="aff001"><label>1</label> <addr-line>Department of Soils and Agrifood Engineering, Université Laval, Québec City, Québec, Canada</addr-line></aff>
+<aff id="aff002"><label>2</label> <addr-line>Quebec Research and Development Centre, Agriculture and Agri-Food Canada, Québec City, Québec, Canada</addr-line></aff>
+<contrib-group>
+<contrib contrib-type="editor" xlink:type="simple">
+<name name-style="western">
+<surname>Esker</surname>
+<given-names>Paul</given-names>
+</name>
+<role>Editor</role>
+<xref ref-type="aff" rid="edit1"/>
+</contrib>
+</contrib-group>
+<aff id="edit1"><addr-line>Pennsylvania State University, UNITED STATES</addr-line></aff>
+<author-notes>
+<fn fn-type="conflict" id="coi001">
+<p>All the funders (Natural Sciences and Engineering Council of Canada, Quebec Ministry of Agriculture, Fisheries and Food, Centre SEVE, Patate Dolbec Inc., Groupe Gosselin FG, Agriparmentier Inc., Patate Laurentienne, Ferme Bergeron-Niquet, and Patates Lac-St- Jean) have declared that no competing interests exist. This does not alter our adherence to PLOS ONE policies on sharing data and materials.</p>
+</fn>
+<corresp id="cor001">* E-mail: <email xlink:type="simple">serge-etienne.parent.1@ulaval.ca</email></corresp>
+</author-notes>
+<pub-date pub-type="epub">
+<day>13</day>
+<month>3</month>
+<year>2020</year>
+</pub-date>
+<pub-date pub-type="collection">
+<year>2020</year>
+</pub-date>
+<volume>15</volume>
+<issue>3</issue>
+<elocation-id>e0230458</elocation-id>
+<history>
+<date date-type="received">
+<day>30</day>
+<month>9</month>
+<year>2019</year>
+</date>
+<date date-type="accepted">
+<day>1</day>
+<month>3</month>
+<year>2020</year>
+</date>
+</history>
+<permissions>
+<copyright-year>2020</copyright-year>
+<copyright-holder>Coulibali et al</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<self-uri content-type="pdf" xlink:href="info:doi/10.1371/journal.pone.0230458"/>
+<abstract>
+<p>Gradients in the elemental composition of a potato leaf tissue (<italic>i</italic>.<italic>e</italic>. its ionome) can be linked to crop potential. Because the ionome is a function of genetics and environmental conditions, practitioners aim at fine-tuning fertilization to obtain an optimal ionome based on the needs of potato cultivars. Our objective was to assess the validity of cultivar grouping and predict potato tuber yields using foliar ionomes. The dataset comprised 3382 observations in Québec (Canada) from 1970 to 2017. The first mature leaves from top were sampled at the beginning of flowering for total N, P, K, Ca, and Mg analysis. We preprocessed nutrient concentrations (ionomes) by centering each nutrient to the geometric mean of all nutrients and to a filling value, a transformation known as row-centered log ratios (clr). A density-based clustering algorithm (<italic>dbscan</italic>) on these preprocessed ionomes failed to delineate groups of high-yield cultivars. We also used the preprocessed ionomes to assess their effects on tuber yield classes (high- and low-yields) on a cultivar basis using k-nearest neighbors, random forest and support vector machines classification algorithms. Our machine learning models returned an average accuracy of 70%, a fair diagnostic potential to detect in-season nutrient imbalance of potato cultivars using clr variables considering potential confounding factors. Optimal ionomic regions of new cultivars could be assigned to the one of the closest documented cultivar.</p>
+</abstract>
+<funding-group>
+<award-group id="award001">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="funder-id">http://dx.doi.org/10.13039/501100000038</institution-id>
+<institution>Natural Sciences and Engineering Research Council of Canada</institution>
+</institution-wrap>
+</funding-source>
+<award-id>CRDPJ 385199-09</award-id>
+</award-group>
+<award-group id="award002">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="funder-id">http://dx.doi.org/10.13039/501100000038</institution-id>
+<institution>Natural Sciences and Engineering Research Council of Canada</institution>
+</institution-wrap>
+</funding-source>
+<award-id>DG-2254</award-id>
+</award-group>
+<award-group id="award003">
+<funding-source>
+<institution>Quebec Ministry of Agriculture, Fisheries and Food</institution>
+</funding-source>
+<award-id>IA216581</award-id>
+</award-group>
+<funding-statement>ZC is partly funded by the Natural Sciences and Engineering Council of Canada (CRDPJ 385199-09 and DG-2254 - <ext-link ext-link-type="uri" xlink:href="https://www.nserc-crsng.gc.ca" xlink:type="simple">https://www.nserc-crsng.gc.ca</ext-link>), the Quebec Ministry of Agriculture, Fisheries and Food (IA216581 - <ext-link ext-link-type="uri" xlink:href="https://www.mapaq.gouv.qc.ca" xlink:type="simple">https://www.mapaq.gouv.qc.ca</ext-link>), Centre SEVE (<ext-link ext-link-type="uri" xlink:href="https://centreseve.recherche.usherbrooke.ca/" xlink:type="simple">https://centreseve.recherche.usherbrooke.ca/</ext-link>), Patate Dolbec Inc. (<ext-link ext-link-type="uri" xlink:href="https://patatesdolbec.com/" xlink:type="simple">https://patatesdolbec.com/</ext-link>), Groupe Gosselin FG (<ext-link ext-link-type="uri" xlink:href="http://gosseling2.com" xlink:type="simple">http://gosseling2.com</ext-link>), Agriparmentier Inc., Ferme Daniel Bolduc Inc. (<ext-link ext-link-type="uri" xlink:href="http://fermedanielbolduc.com/" xlink:type="simple">http://fermedanielbolduc.com/</ext-link>), Patate Laurentienne, Ferme Bergeron-Niquet, and Patates Lac-St-Jean (<ext-link ext-link-type="uri" xlink:href="http://plsj.ca/" xlink:type="simple">http://plsj.ca/</ext-link>). There was no additional external funding received for this study. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript</funding-statement>
+</funding-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="1"/>
+<page-count count="15"/>
+</counts>
+<custom-meta-group>
+<custom-meta id="data-availability">
+<meta-name>Data Availability</meta-name>
+<meta-value>All relevant data are within the paper and its Supporting Information files. There is no restriction on sharing of data and/or materials.</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec id="sec001" sec-type="intro">
+<title>1 Introduction</title>
+<p>Potato cultivars are commonly classified into maturity groups based on the number of days from planting to maturity [<xref ref-type="bibr" rid="pone.0230458.ref001">1</xref>]. Compared to other maturity groups, cultivars with longer maturity generally show yield potential that is similar or higher [<xref ref-type="bibr" rid="pone.0230458.ref002">2</xref>–<xref ref-type="bibr" rid="pone.0230458.ref004">4</xref>] because of higher genetic potential [<xref ref-type="bibr" rid="pone.0230458.ref005">5</xref>] related to higher foliar nitrogen status [<xref ref-type="bibr" rid="pone.0230458.ref006">6</xref>] and root acquisition rate [<xref ref-type="bibr" rid="pone.0230458.ref007">7</xref>]. Hence, nutrient management of potato cultivars often consider the cultivar maturity group. However, nutrient profiles or ionomes [<xref ref-type="bibr" rid="pone.0230458.ref008">8</xref>, <xref ref-type="bibr" rid="pone.0230458.ref009">9</xref>] may vary among potato cultivars of the same maturity groups because cultivars inherit from a diversity of parents specific traits for nutrient absorption and assimilation [<xref ref-type="bibr" rid="pone.0230458.ref010">10</xref>]. Indeed, White et al. [<xref ref-type="bibr" rid="pone.0230458.ref011">11</xref>] provided evidence of important ionome variations in angiosperm species and stated that plant families could be distinguished by their shoot ionomes. Successful classifications of plant species based on axis-reductions have been implemented on compositionally preprocessed plant ionomes [<xref ref-type="bibr" rid="pone.0230458.ref012">12</xref>, <xref ref-type="bibr" rid="pone.0230458.ref013">13</xref>]. The potato cultivar may also be classified similarly, allowing newly introduced cultivars to benefit from the documented nutrient management of older cultivars. Hence, the foliar ionome, easily collected from field trials, could provide a tool for the fertilization of newly introduced cultivars.</p>
+<p>Tissue ionome portrays plant nutritional status [<xref ref-type="bibr" rid="pone.0230458.ref013">13</xref>] under the assumption of causal relationships between plant growth rate and nutrient concentration in a tissue [<xref ref-type="bibr" rid="pone.0230458.ref014">14</xref>, <xref ref-type="bibr" rid="pone.0230458.ref015">15</xref>]. In survey datasets, reference compositions are those that are nutritionally balanced [<xref ref-type="bibr" rid="pone.0230458.ref012">12</xref>]. Imbalanced ionomes could be rebalanced theoretically through a perturbation operation [<xref ref-type="bibr" rid="pone.0230458.ref016">16</xref>] <italic>i</italic>.<italic>e</italic>., a change in tissue composition after nutrient stress has been applied. Any factor impacting yield response to nutrients can perturb leaf composition [<xref ref-type="bibr" rid="pone.0230458.ref017">17</xref>]. Fertilization perturbs soil composition [<xref ref-type="bibr" rid="pone.0230458.ref018">18</xref>] by supplying readily available plant-nutrients [<xref ref-type="bibr" rid="pone.0230458.ref019">19</xref>].</p>
+<p>Because nutrients interact in the plant, Baxter [<xref ref-type="bibr" rid="pone.0230458.ref020">20</xref>] suggested that the ionome could be treated as a combination of elements rather than elements taken in isolation. Parent [<xref ref-type="bibr" rid="pone.0230458.ref013">13</xref>] described ionomes as multivariate balance systems of isometric log-ratios [<xref ref-type="bibr" rid="pone.0230458.ref016">16</xref>]. Isometric log-ratios maps vectors of concentrations, which are strictly positive data constrained to the measurement unit that convey only relative information, to a real space of orthonormal coordinates [<xref ref-type="bibr" rid="pone.0230458.ref021">21</xref>]. Indeed, ionomes are intrinsically multivariate: each part cannot be interpreted without being related to the other parts of the whole [<xref ref-type="bibr" rid="pone.0230458.ref022">22</xref>]. Parent and Dafir [<xref ref-type="bibr" rid="pone.0230458.ref023">23</xref>] developed the compositional nutrient diagnosis in plants using row-centered log-ratios (clr). Thereafter, compositional data transformation has been used to preprocess combined nutrients traits of plant species and cultivars [<xref ref-type="bibr" rid="pone.0230458.ref013">13</xref>, <xref ref-type="bibr" rid="pone.0230458.ref024">24</xref>–<xref ref-type="bibr" rid="pone.0230458.ref026">26</xref>] as well as animal species [<xref ref-type="bibr" rid="pone.0230458.ref027">27</xref>], and human food [<xref ref-type="bibr" rid="pone.0230458.ref028">28</xref>, <xref ref-type="bibr" rid="pone.0230458.ref029">29</xref>].</p>
+<p>The first objective of this study was to identify clusters of potato cultivars based on their leaf ionomes. The second objective was to develop, evaluate and compare the performance of machine learning algorithms in predicting yield categories using ionomes. The third objective was to develop a conceptual workflow to adjust the ionome of potato cultivars using compositional perturbations. Our hypotheses were that (1) nutritionally balanced leaf ionomes of potato cultivars differ among potato cultivars, (2) tuber yield is impacted by specifically leaf compositional traits, and (3) cultivar-specific leaf ionomes could be rebalanced using a perturbation operation.</p>
+</sec>
+<sec id="sec002" sec-type="materials|methods">
+<title>2 Methodology</title>
+<sec id="sec003">
+<title>2.1 Data set</title>
+<p>The data set is a collection of potato surveys, and nitrogen (N), phosphorus (P) and potassium (K) fertilizer trials conducted in the province of Québec (Canada) from 1970 to 2017 (<xref ref-type="supplementary-material" rid="pone.0230458.s001">S1 Table</xref>) between the US border (45<sup>th</sup> parallel) and the Northern limit of cultivation (49<sup>th</sup> parallel). The data set was filtered to remove foliar samples collected too early or too late from the beginning (10%) of flowering, as reported by scouting teams, and where three or more of the five major elements (N, P, K, Ca and Mg) have not been quantified. The complete data set comprised 3382 observations of 151 field trials. Five maturity classes were represented, and we matched the duration from planting to harvest described by the Canadian Food Inspection Agency [<xref ref-type="bibr" rid="pone.0230458.ref001">1</xref>], although the names differed: early season (65–70 days), early mid-season (70–90 days), mid-season (90–110 days), mid-season late (110–130) and late season (130 days and more) cultivars. The number of samples per cultivar and the corresponding maturity classes are reported in <xref ref-type="supplementary-material" rid="pone.0230458.s002">S2 Table</xref>.</p>
+</sec>
+<sec id="sec004">
+<title>2.2 Diagnostic tissue composition</title>
+<p>The potato diagnostic tissue is the first mature leaf (4<sup>th</sup> leaf from top) sampled at the beginning (10%) of the blooming stage [<xref ref-type="bibr" rid="pone.0230458.ref015">15</xref>, <xref ref-type="bibr" rid="pone.0230458.ref030">30</xref>]. Twenty to 30 leaves were collected at random in each plot, composited, dried at 65°C, ground to pass through a 1 mm sieve, and analyzed for N, P, K, Ca and Mg concentrations after dissolution of combustion. Total N was determined by micro-Kjeldahl or Dumas combustion (Leco CNS-2000 analyzer, St. Joseph, MI, USA). After acid dissolution [<xref ref-type="bibr" rid="pone.0230458.ref031">31</xref>], K, Ca, and Mg concentrations were quantified by atomic absorption spectrometry or inductively coupled plasma spectroscopy (ICP), and P by colorimetry or ICP. We made no distinction between methodologies in the analysis of ionomes.</p>
+</sec>
+<sec id="sec005">
+<title>2.3 Processing nutrient composition to nutrient balances</title>
+<p>The compositional space [<xref ref-type="bibr" rid="pone.0230458.ref016">16</xref>] of the leaf tissue comprised five nutrients (N, P, K, Mg, Ca) and undetermined components amalgamated into a filling value (Fv) computed by difference between the measurement unit and the sum of quantified nutrients. Tissue components were preprocessed using the row-centered log-ratio transformation, as follows [<xref ref-type="bibr" rid="pone.0230458.ref023">23</xref>]:
+<disp-formula id="pone.0230458.e001">
+<alternatives>
+<graphic id="pone.0230458.e001g" mimetype="image" position="anchor" xlink:href="info:doi/10.1371/journal.pone.0230458.e001" xlink:type="simple"/>
+<mml:math display="block" id="M1">
+<mml:msub><mml:mrow><mml:mi>c</mml:mi><mml:mi>l</mml:mi><mml:mi>r</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mi>l</mml:mi><mml:mi>n</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mrow><mml:mi>x</mml:mi></mml:mrow><mml:mrow><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:mi>g</mml:mi><mml:mo>(</mml:mo><mml:mi>x</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:mfrac><mml:mo>)</mml:mo></mml:mrow>
+</mml:math>
+</alternatives>
+<label>(1)</label>
+</disp-formula>
+where <italic>x</italic><sub><italic>i</italic></sub> is raw concentration of the i<sup>th</sup> component and <italic>g(x)</italic> is the geometric mean across components including the filling value.</p>
+</sec>
+<sec id="sec006">
+<title>2.4 Clustering cultivars</title>
+<p>Yield thresholds are useful for decision-making. Because tuber yield potential varies widely among cultivars, we processed by discretizing tuber yields into low- and high-productivity categories [<xref ref-type="bibr" rid="pone.0230458.ref012">12</xref>] by ranking the marketable yield in ascending order within a given cultivar, and selecting the yield corresponding to the 65<sup>th</sup> percentile as cut-off between the two subgroups. Hence, each cultivar had its cut-off with respect to its yield potential as shown in <xref ref-type="supplementary-material" rid="pone.0230458.s002">S2 Table</xref>. The high-yielding subpopulation ionomes were used to assess cultivars clustering ability. This subgroup comprised 1190 occurrences (after the exclusion of 144 outliers) across 151 trials and 47 cultivars. A density-based clustering method [<xref ref-type="bibr" rid="pone.0230458.ref032">32</xref>] was used to delineate cultivar groups of similar compositions using clr variables.</p>
+</sec>
+<sec id="sec007">
+<title>2.5 Ionome effect and yield prediction</title>
+<p>Machine learning algorithms can either regress to predict continuous variables or classify to predict categories [<xref ref-type="bibr" rid="pone.0230458.ref033">33</xref>]. Tuber yield categories were predicted using clr variables and information on ionomic groups of the full data set (high and low yielders <italic>i</italic>.<italic>e</italic>. 3382 rows). Three machine learning algorithms were compared: k-nearest neighbors, random forest and support vector machines.</p>
+<p>We estimated the relative influence of variables in the model and their rank by examining how can prediction error increases when data for a variable is permuted while all others are left unchanged [<xref ref-type="bibr" rid="pone.0230458.ref034">34</xref>, <xref ref-type="bibr" rid="pone.0230458.ref035">35</xref>]. A variable can score a zero or too small value compared to others. Deleting such variable from the dataset should not impact on the results. The random forest model was used for feature selection to assess importance of each clr variable in predicting tuber yield, but none of the variable was removed.</p>
+<p>The data were split into training (75%) and testing (remaining 25%) sets at cultivar level i.e., for each cultivar the samples were randomly separated according to these proportions. The performance of the classification models was assessed using accuracy computed with the testing set. Applied to the context, the four quadrants defined by Swets [<xref ref-type="bibr" rid="pone.0230458.ref036">36</xref>] in binary system diagnosis to delineate the response classes are presented in the contingency table (<xref ref-type="table" rid="pone.0230458.t001">Table 1</xref>). The accuracy is the proportion of correctly-predicted instances:
+<disp-formula id="pone.0230458.e002">
+<alternatives>
+<graphic id="pone.0230458.e002g" mimetype="image" position="anchor" xlink:href="info:doi/10.1371/journal.pone.0230458.e002" xlink:type="simple"/>
+<mml:math display="block" id="M2">
+<mml:mi>A</mml:mi><mml:mi>c</mml:mi><mml:mi>c</mml:mi><mml:mi>u</mml:mi><mml:mi>r</mml:mi><mml:mi>a</mml:mi><mml:mi>c</mml:mi><mml:mi>y</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mi>T</mml:mi><mml:mi>N</mml:mi><mml:mo>+</mml:mo><mml:mi>T</mml:mi><mml:mi>P</mml:mi></mml:mrow><mml:mrow><mml:mi>T</mml:mi><mml:mi>N</mml:mi><mml:mo>+</mml:mo><mml:mi>T</mml:mi><mml:mi>P</mml:mi><mml:mo>+</mml:mo><mml:mi>F</mml:mi><mml:mi>N</mml:mi><mml:mo>+</mml:mo><mml:mi>F</mml:mi><mml:mi>P</mml:mi></mml:mrow></mml:mfrac>
+</mml:math>
+</alternatives>
+<label>(2)</label>
+</disp-formula></p>
+<table-wrap id="pone.0230458.t001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0230458.t001</object-id>
+<label>Table 1</label> <caption><title>Term definitions used for the study.</title></caption>
+<alternatives>
+<graphic id="pone.0230458.t001g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.t001" xlink:type="simple"/>
+<table>
+<colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="center" colspan="2" rowspan="2"/>
+<th align="center" colspan="2">Observed yield</th>
+</tr>
+<tr>
+<th align="center">Low (unbalanced)</th>
+<th align="center">High (balanced)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" rowspan="2"><bold>Predicted yield</bold></td>
+<td align="left">Low</td>
+<td align="left"><bold>True positive (TP)</bold>: observed low-yielders correctly predicted as low-yielders.</td>
+<td align="left"><bold>False positive (FP)</bold>: observed high-yielders incorrectly predicted as low-yielders.</td>
+</tr>
+<tr>
+<td align="left">High</td>
+<td align="left"><bold>False negative (FN)</bold>: observed low-yielders incorrectly predicted as high-yielders.</td>
+<td align="left"><bold>True negative (TN)</bold>: observed high-yielders correctly predicted as high-yielders.</td>
+</tr>
+</tbody>
+</table>
+</alternatives>
+<table-wrap-foot>
+<fn id="t001fn001"><p>As in medical sciences, the <italic>negative</italic> term is used in cases where no intervention is needed after diagnosis.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="sec008">
+<title>2.6 Rebalancing a composition: The enchanting islands</title>
+<p>A compositional perturbation is a translation in the compositional space [<xref ref-type="bibr" rid="pone.0230458.ref037">37</xref>, <xref ref-type="bibr" rid="pone.0230458.ref038">38</xref>]. A perturbation vector expressed as clr values contains a series of deltas (differences). Once back-transformed into the compositional space, the perturbation vector alters a composition through a perturbation (⊕) operation as follows [<xref ref-type="bibr" rid="pone.0230458.ref037">37</xref>]:
+<disp-formula id="pone.0230458.e003">
+<alternatives>
+<graphic id="pone.0230458.e003g" mimetype="image" position="anchor" xlink:href="info:doi/10.1371/journal.pone.0230458.e003" xlink:type="simple"/>
+<mml:math display="block" id="M3">
+<mml:mi>A</mml:mi><mml:mo>⊕</mml:mo><mml:mi mathvariant="normal">B</mml:mi><mml:mo>=</mml:mo><mml:mo>[</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>]</mml:mo><mml:mo>⊕</mml:mo><mml:mo>[</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>]</mml:mo><mml:mo>=</mml:mo><mml:mi mathvariant="script">C</mml:mi><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mo>…</mml:mo><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>a</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi></mml:mrow></mml:msub><mml:mo>×</mml:mo><mml:msub><mml:mrow><mml:mi>b</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo>
+</mml:math>
+</alternatives>
+<label>(3)</label>
+</disp-formula>
+where a D-part composition A is perturbed (⊕) by a D-part composition B, and <inline-formula id="pone.0230458.e004"><alternatives><graphic id="pone.0230458.e004g" mimetype="image" position="anchor" xlink:href="info:doi/10.1371/journal.pone.0230458.e004" xlink:type="simple"/><mml:math display="inline" id="M4"><mml:mi mathvariant="script">C</mml:mi></mml:math></alternatives></inline-formula> is the closure operator to constant sum.</p>
+<p>We used the testing set to display the effect of a perturbation across the simplex. We selected two elements (N and P) and simulated an increase of their initial (observed) clr values by 20% (theoretically). The observed (ionome of the instance) and new clr vector (perturbed ionome) were back-transformed into N, P, K, Ca, Mg and Fv compositional space for comparison using familiar concentration units.</p>
+<p>The high yielders of the training set correctly diagnosed as balanced (true negative specimens) by the most accurate model were used as the reference subpopulations. The clr values of these reference specimens were used as reference nutritional status at high yield potential. A potato nutrient imbalance index was computed as a distance from the closest high-yielding specimen using the Aitchison distance, <italic>i</italic>.<italic>e</italic>. the Euclidean distance between compositions using clr-transformed concentrations [<xref ref-type="bibr" rid="pone.0230458.ref039">39</xref>]. For any misbalanced or new specimen of a given cultivar, the closest true negative (closest reference composition) was identified as the sample with the minimum Aitchison distance from the new composition. The nutrient clr differences defining the Aitchison distance may be considered as apparently excess or deficiency of the nutrient requiring correcting measures in a multivariate and compositional data perspective [<xref ref-type="bibr" rid="pone.0230458.ref040">40</xref>]. Hence, the clr space of nutrient components (N, P, K, Ca, Mg) was described not as an ellipsoidal hyper-space [<xref ref-type="bibr" rid="pone.0230458.ref041">41</xref>] but as islands of high-yielding specimens dispersed in the hyper-space of differently yielding specimens. The closer is a specimen from the enchanting island, the higher its chance to become a high-yielder [<xref ref-type="bibr" rid="pone.0230458.ref040">40</xref>]. The clr-difference was converted into a perturbation vector between two nutrient compositions expressed as familiar nutrient concentrations.</p>
+</sec>
+<sec id="sec009">
+<title>2.7 Statistical analysis</title>
+<p>Statistical computations were performed in the R statistical environment version 3.6.1 [<xref ref-type="bibr" rid="pone.0230458.ref042">42</xref>]. Compositional data analysis was conducted using the R <italic>compositions</italic> package version 1.40–2 [<xref ref-type="bibr" rid="pone.0230458.ref043">43</xref>]. Multivariate outliers were removed for robust multivariate analysis [<xref ref-type="bibr" rid="pone.0230458.ref044">44</xref>] using the Mahalanobis distance at a 0.01 level of significance with the R <italic>mvoutlier</italic> package version 2.0.9 [<xref ref-type="bibr" rid="pone.0230458.ref045">45</xref>]. The clustering operation were performed using <italic>dbscan</italic> package version 1.1–3 [<xref ref-type="bibr" rid="pone.0230458.ref032">32</xref>]. Linear discriminant analysis (LDA) was conducted using the R <italic>ade4</italic> package version 1.7–13 [<xref ref-type="bibr" rid="pone.0230458.ref046">46</xref>] which allows computing linear combinations of clr coordinates that best discriminate cultivars ionomes centroids. Supervised analysis was conducted using the <italic>caret</italic> package version 6.0–84 [<xref ref-type="bibr" rid="pone.0230458.ref047">47</xref>]. Our results are reproducible by using the R computation codes and data given as supplementary information and available online in a GitHub repository (<ext-link ext-link-type="uri" xlink:href="https://git.io/Jvt2r" xlink:type="simple">https://git.io/Jvt2r</ext-link>).</p>
+</sec>
+</sec>
+<sec id="sec010" sec-type="results">
+<title>3 Results</title>
+<sec id="sec011">
+<title>3.1 Cluster analysis</title>
+<p>The data set used for clustering is described in <xref ref-type="supplementary-material" rid="pone.0230458.s002">S2 Table</xref>. The AC Chaleur cultivar showed the lowest tuber marketable yield cut-off (65<sup>th</sup> percentile) at 17.4 Mg ha<sup>-1</sup> and Red-Maria, the highest at 64.6 Mg ha<sup>-1</sup>. Average marketable yield was 40.5 Mg ha<sup>-1</sup> for high yielders and 24.8 Mg ha<sup>-1</sup> for low yielders. In comparison, average potato tuber yields in Canada and Québec were 31.2 Mg ha<sup>-1</sup> and 32.2 Mg ha<sup>-1</sup> respectively, in 2018 [<xref ref-type="bibr" rid="pone.0230458.ref048">48</xref>].</p>
+<p>The <italic>dbscan</italic> clustering function looked for dense regions in the clr-space, and detected a single cluster of cultivars <italic>i</italic>.<italic>e</italic>., cultivars were scattered without any particular dense region. A principle components analysis allowed to map cultivars and nutrients in the biplot shown in <xref ref-type="fig" rid="pone.0230458.g001">Fig 1</xref>. The principle components scores mapped on the distance biplot (<xref ref-type="fig" rid="pone.0230458.g001">Fig 1A</xref>) showed no particular pattern allowing groups partition. The clr correlation loadings (<xref ref-type="fig" rid="pone.0230458.g001">Fig 1B</xref>) showed a negative relationship between K and Mg, P and Ca, and positive relationship between N and P in agreement to concentration changes with time as the plant matures [<xref ref-type="bibr" rid="pone.0230458.ref049">49</xref>]. Discrepancies between cultivars were driven mainly by Mg and K on the first axis, and by P and Ca on the second axis (right hand side plot).</p>
+<fig id="pone.0230458.g001" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0230458.g001</object-id>
+<label>Fig 1</label>
+<caption>
+<title/>
+<p>Principle components biplot of potato ionome showing (A) scores in distance scaling and (B) loadings in correlation scaling.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.g001" xlink:type="simple"/>
+</fig>
+</sec>
+<sec id="sec012">
+<title>3.2 Predicting tuber yield</title>
+<p>Classification models assigned explanatory clr variables to two categorical tuber marketable yield: high- and low-yielders. The random-forest algorithm allowed to rank the importance of variables in the model. The clr of nitrogen appeared to be the most discriminant variable between tuber yield categories, followed by the amalgamated unknown components (Fv), then Ca, Mg and, finally, P.</p>
+<p>After splitting data into training (75%) and testing (25%) data sets, we used a ten-fold cross-validation process that sequentially splits the training data set into ten parts, using nine parts for calibration and the remainder for validation. The <italic>k</italic>-nearest neighbours, the random forest and the support vector machine models returned practically similar predictive accuracies (although slightly lower for the support vector machine algorithm), with a mean accuracy of 70% representing 591 successful and 254 unsuccessful cases classification with the testing set. The null hypothesis for a random classifier <italic>i</italic>.<italic>e</italic>., non-informative classification consisting of an equal distribution of 50% successful and 50% unsuccessful cases was rejected after a χ<sup>2</sup> homogeneity test (χ<sup>2</sup> = 69.135, p &lt; 2.2 10<sup>−16</sup>). Since all the models returned practically similar accuracy over the testing set, predictions with the <italic>k</italic>-nearest neighbors model were used for interpreting. There was high variation in model fit by cultivar as shown in <xref ref-type="fig" rid="pone.0230458.g002">Fig 2</xref>. The accuracy at testing varied from 25% for Estima and Waneta, to 100% for Ambra, Carolina, Dark Red Chieftain, Harmony, Peribonka and Viking. All these cultivars had small sample sizes in the dataset, as shown in the <xref ref-type="supplementary-material" rid="pone.0230458.s002">S2 Table</xref>.</p>
+<fig id="pone.0230458.g002" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0230458.g002</object-id>
+<label>Fig 2</label>
+<caption>
+<title>The k nearest neighbors model evaluation accuracies for cultivars.</title>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.g002" xlink:type="simple"/>
+</fig>
+</sec>
+<sec id="sec013">
+<title>3.3 Ionome perturbation</title>
+<p>The true negative specimens (correctly diagnosed as balanced) comprising 783 occurrences in the training data set provided the clr reference values required to compute the Aitchison distance, which is equal to the Euclidean distance across clr-transformed compositions. The <xref ref-type="supplementary-material" rid="pone.0230458.s003">S3 Table</xref> displays mean values for each cultivar. Using the Aitchison metric, the closest true negative specimen was set as the reference composition for each imbalanced specimen. In the clr-space, the difference between the reference and the imbalanced compositions returns a perturbation vector. The <xref ref-type="fig" rid="pone.0230458.g003">Fig 3</xref> shows the imbalanced sample with the highest Aitchison distance from its reference and the perturbation to apply as a translation to reach a balanced ionome.</p>
+<fig id="pone.0230458.g003" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0230458.g003</object-id>
+<label>Fig 3</label>
+<caption>
+<title>Perturbation vector example mapped using the most imbalanced sample.</title>
+<p>The most imbalanced observation nutrient composition was (0.0601, 0.0037, 0.0355, 0.0032, 0.0048. 0.8919), the nearest reference composition was (0.0561, 0.0036, 0.0603, 0.0052, 0.0184, 0.8565), the corresponding perturbation vector was (0.0919, 0.0965, 0.1696, 0.1629, 0.3832, 0.0959) for N, P, K, Mg, Ca and Fv respectively. The Aitchison distance computed between the observation and its associated true negative was 1.135.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.g003" xlink:type="simple"/>
+</fig>
+</sec>
+</sec>
+<sec id="sec014" sec-type="conclusions">
+<title>4 Discussion</title>
+<sec id="sec015">
+<title>4.1 Clustering potato cultivars</title>
+<p>The Canadian Food Inspection Agency classified potato cultivars broadly into maturity groups based on the time elapsed between planting and maturity [<xref ref-type="bibr" rid="pone.0230458.ref001">1</xref>]. However, nutrient requirements, especially nitrogen, vary widely between cultivars of the same maturity group. In New Brunswick (Canada), Zebarth et al. [<xref ref-type="bibr" rid="pone.0230458.ref050">50</xref>] recommended 200–208 kg N ha<sup>-1</sup> for Russet Norkota (early-season cultivar) and Russet Burbank (late-season cultivar), 190 kg N ha<sup>-1</sup> for Superior (early-mid-season cultivar) and Goldrush (mid-season cultivar), 175 kg N ha<sup>-1</sup> for Shepody (mid-season), 135 kg N ha<sup>-1</sup> for early cultivars for the table market, 160–180 kg N ha<sup>-1</sup> for other mid-season, 180–200 kg N ha<sup>-1</sup> for other late, and 135–160 kg N ha<sup>-1</sup> for low N requirement cultivars. Such large discrepancies within the same cultivar maturity group was attributed to differential foliar gene expression [<xref ref-type="bibr" rid="pone.0230458.ref006">6</xref>] and root development [<xref ref-type="bibr" rid="pone.0230458.ref007">7</xref>]. Hence, information additional to maturity grouping is needed to assess nutrient requirements of potato cultivars. Huang and Salt [<xref ref-type="bibr" rid="pone.0230458.ref051">51</xref>] reported that ionomics allows the discovery of genes controlling natural variation in the plant ionome and for Salt et al. [<xref ref-type="bibr" rid="pone.0230458.ref009">9</xref>], ionomics could capture information about the functional state of an organism driven by genetic and environmental factors. The content of plant tissue reflects what the plant can absorb from the soil and for each nutrient, there is a correlation between its concentration and yield. Moreover, since tissue analysis is also carried out to observe the effect of fertilizer applications, and for determining the in-season or next season nutrient requirement [<xref ref-type="bibr" rid="pone.0230458.ref052">52</xref>, <xref ref-type="bibr" rid="pone.0230458.ref053">53</xref>], ionomes could be useful in discriminating potato cultivars. Indeed, using a small data set of eight potato cultivars, Hernandes et al. [<xref ref-type="bibr" rid="pone.0230458.ref010">10</xref>] showed that foliar nutrient profiles varied widely among cultivars of the same maturity group. According to Parent et al. [<xref ref-type="bibr" rid="pone.0230458.ref012">12</xref>], variations in ionomes could be interpreted only partly as genotypic effect, and phenotypic plasticity can also be driven by nutrient supply capacity specific to agroecosystems while breeding programs are conducted under relatively luxurious environments to reach high productivity. The N, Mg and K clr values, that dominated principal components (<xref ref-type="fig" rid="pone.0230458.g001">Fig 1</xref>), could reflect the abilities of individual cultivars to acquire and use those nutrients more efficiently [<xref ref-type="bibr" rid="pone.0230458.ref054">54</xref>, <xref ref-type="bibr" rid="pone.0230458.ref055">55</xref>]. Natale et al. [<xref ref-type="bibr" rid="pone.0230458.ref056">56</xref>] provided evidence that in general macronutrient contents differ among species and cultivars and within the same species for fruit trees. For N, K and Ca, this range is wider because of higher requirement of these elements by plants, and narrower for P, Mg and S, indicating smaller demand for the latter.</p>
+<p>To cluster is to recognize that objects are sufficiently similar to be put in the same group, and to identify distinctions or separations between groups of objects [<xref ref-type="bibr" rid="pone.0230458.ref057">57</xref>, <xref ref-type="bibr" rid="pone.0230458.ref058">58</xref>]. Based on the assumptions of differential genotypic potential, root development, nutrient requirements, nutrient uptake and use efficiency, the goal was to discover interesting structures in the N, P, K, Mg and Ca contents of the diagnosis tissue in order to decipher dissimilarities between cultivars [<xref ref-type="bibr" rid="pone.0230458.ref033">33</xref>]. However, the process failed to discriminate groups of cultivars along the clr coordinates. Hernandes et al. [<xref ref-type="bibr" rid="pone.0230458.ref010">10</xref>] reached similar results with overlapping nutrient profiles between cultivar groups depending on isometric log ratio (ilr) coordinates. They found similar nutrient profiles between cultivars groups along some ilr coordinates and very different ones along others. While ionome dissimilarities are not numerically compelling, they could assist classifying new cultivars into appropriate ionomic group to benefit from costly fertilizer trials conducted on cultivars of the same group.</p>
+</sec>
+<sec id="sec016">
+<title>4.2 Tuber marketable yield prediction</title>
+<p>The P content of the diagnostic leaf did not appear useful in predicting potato tuber yield classes. Other elements (N, K, Ca and Mg) showed important contribution of their clr values to the prediction quality metric, especially N, which is directly related to photosynthesis [<xref ref-type="bibr" rid="pone.0230458.ref059">59</xref>]. Since the fertilization trials were conducted over a time span of 47 years (1970–2017), the question arises whether the different methodology of quantifying P (colorimetry/ICP) may have contributed to depreciating this variable in predicting tuber yield classes. The ICP method is shown to be faster and to give higher results for total phosphorus content in ‘soil’ extracts in comparison to the colorimetric method. However, there are exceptions and controversial results [<xref ref-type="bibr" rid="pone.0230458.ref060">60</xref>–<xref ref-type="bibr" rid="pone.0230458.ref062">62</xref>]. Ivanov et al. [<xref ref-type="bibr" rid="pone.0230458.ref061">61</xref>] found that the two methods for total P determination in plant material were highly correlated, and the results were generally within 5% to 10% of one another. Moreover, Valkama et al. [<xref ref-type="bibr" rid="pone.0230458.ref063">63</xref>] reported that, although agricultural practices, soil conditions and analytical techniques have undergone substantial changes over time, the differences between old and recent experiments in yield responses to P application were not statistically important. For all these reasons, we consider the two analytical methods equally relevant to the analysis. The low importance of the P clr variable in predicting tuber yield classes may come from its correlation with Ca. Globally, the selection of relevant features is achieved, by first checking the correlation between features and response to select the features that have correlation above a selected level (<italic>e</italic>.<italic>g</italic>., 0.5). Then, the independent variables need to be uncorrelated with one another. If some features are correlated, only one is kept. The process selected the <italic>clr_Ca</italic> variable (alphabetical order) instead of <italic>clr_P</italic> since these features are correlated as shown in <xref ref-type="fig" rid="pone.0230458.g001">Fig 1B</xref>. In this study no element was discarded from the process relative to its importance.</p>
+<p>The tested algorithms (<italic>k</italic>-nearest neighbours, random forest and support vector machine) returned similar accuracies in the prediction of yield classes using clr variables as predictors and showed fair diagnostic potential to detect nutrient imbalance. The correctly predicted high and low yielders reached 70% in the testing data set. The models classified more accurately the yield categories compared to a random classifier [<xref ref-type="bibr" rid="pone.0230458.ref064">64</xref>]. Specimens classified as false negatives (<italic>i</italic>.<italic>e</italic>., low yielders incorrectly classified as high yielders) are attributable to limiting conditions other than N, P, K, Mg, and Ca nutrition: soil physical and chemical properties [<xref ref-type="bibr" rid="pone.0230458.ref065">65</xref>, <xref ref-type="bibr" rid="pone.0230458.ref066">66</xref>], fertilization [<xref ref-type="bibr" rid="pone.0230458.ref067">67</xref>], management failures, diseases [<xref ref-type="bibr" rid="pone.0230458.ref068">68</xref>] or weather events [<xref ref-type="bibr" rid="pone.0230458.ref069">69</xref>] impacting plants growth and yield potential. False positive specimens (<italic>i</italic>.<italic>e</italic>., high yielders incorrectly classified as low yielders) indicate luxury consumption when nutrient concentrations are higher [<xref ref-type="bibr" rid="pone.0230458.ref012">12</xref>, <xref ref-type="bibr" rid="pone.0230458.ref070">70</xref>], or other particularly favorable growth conditions. The confusion matrix built for cultivars revealed poor predictive accuracy for certain cultivars (<italic>i</italic>.<italic>e</italic>., 25% for Estima and Waneta) and conversely an accuracy of 100% for others (<italic>i</italic>.<italic>e</italic>., Ambra, Peribonka) as shown in <xref ref-type="fig" rid="pone.0230458.g002">Fig 2</xref>. These cultivars involved mainly small sample sizes (only one, two or three high-yielders and five, six or lightly more low-yielders). The problems of small-data in machine learning are numerous, but mainly revolve around over-fitting. The training and testing datasets division could only aggregate observations of one class in the training set so that the model would train to always predict this dominant class [<xref ref-type="bibr" rid="pone.0230458.ref071">71</xref>]. The model could also memorize labels, which is not ideal for generalizing from new data. Brownlee [<xref ref-type="bibr" rid="pone.0230458.ref072">72</xref>] explained that imbalanced classifications (one or less examples in a minority class for hundreds or more examples in the other) pose a challenge for predictive modeling as most of the machine learning algorithms used for classification were designed around the assumption of an equal number of examples for each class. This results in models that have poor predictive performance, specifically for the minority class. The controversial accuracy level for some cultivars (especially low level) could also come from other yield limiting factors specific to the experiments but not involved in this study, as for false positive specimens. Our model was not effective for these cultivars treated separately.</p>
+<p>The differential nutrition of potato cultivars could be addressed objectively using mineral analysis of the diagnostic leaf. More data are needed for poorly documented cultivars. Moreover, dedicated models could be trained for cultivars for which sufficient data are available (e.g., Goldrush, Superior, FL 1207, Chieftain). Other algorithmic, sampling and quality measurement approaches could further be implemented to deal with the problems of small-data and unequal distribution of classes [<xref ref-type="bibr" rid="pone.0230458.ref071">71</xref>, <xref ref-type="bibr" rid="pone.0230458.ref072">72</xref>]. One could extend the predictors to the experimental conditions (soils, weather data), fitting a site-and-cultivar-specific nutrients diagnosis model.</p>
+</sec>
+<sec id="sec017">
+<title>4.3 Perturbation vector for fertilizer recommendation</title>
+<p>Rational fertilization requires information on the nutrients that are available in the soil, and the nutritional status of the plant [<xref ref-type="bibr" rid="pone.0230458.ref014">14</xref>] as portrayed by the diagnostic tissue composition [<xref ref-type="bibr" rid="pone.0230458.ref014">14</xref>, <xref ref-type="bibr" rid="pone.0230458.ref015">15</xref>]. However, the diagnosis of deficiency and toxicity of mineral nutrients may be complicated in field-grown plants where more than one mineral nutrient is deficient or where there is a deficiency of one nutrient and simultaneously toxicity of another [<xref ref-type="bibr" rid="pone.0230458.ref014">14</xref>]. The scientific principle behind tissue analysis is that healthy plants contain predictable concentrations of analytical nutrients [<xref ref-type="bibr" rid="pone.0230458.ref073">73</xref>]. The values are compared to established norms for inadequate, adequate and excess levels. However, Parent et al. [<xref ref-type="bibr" rid="pone.0230458.ref013">13</xref>] proved that this concept of growth-limiting nutrient concentrations supported by the <italic>Law of minimum</italic> and illustrated by Liebig’s barrel, should be replaced by a concept of growth-limiting nutrient balances illustrated by a pan balance design, where groups of elements are balanced optimally against each other in weighing pans.</p>
+<p>The difference between two equal-length compositional vectors can only be computed using tools of compositional data analysis. The perturbation vector concept applied to foliar tissue diagnosis returns a scaling operator [<xref ref-type="bibr" rid="pone.0230458.ref021">21</xref>] that when applied to an imbalanced composition translates it (theoretically) into a balanced composition with high yield potential (<italic>i</italic>.<italic>e</italic>., true negative). Although the closure of the simplex implies that a perturbation on the clr of a specific nutrient is methodologically not a change in proportion of a single nutrient, perturbations expressed in the clr space appear suitable for interpretation. Indeed, the difference measured between clr values of the diagnosed sample and reference (true negative) specimen can be ranked using the sign of that difference [<xref ref-type="bibr" rid="pone.0230458.ref010">10</xref>, <xref ref-type="bibr" rid="pone.0230458.ref074">74</xref>, <xref ref-type="bibr" rid="pone.0230458.ref075">75</xref>], hence indicating which components are at excessive or deficient levels. As provided by Parent [<xref ref-type="bibr" rid="pone.0230458.ref040">40</xref>], K and Mg were apparently deficient while N, P and Ca were apparently in excess compared to the closest <italic>reference</italic> specimen (<xref ref-type="fig" rid="pone.0230458.g003">Fig 3</xref>). Using the same approach, ionomes of newly introduced cultivars with unknown nutrient requirements could be assigned to the cultivars of known nutrient requirements showing the closest ionomes.</p>
+<p>A perturbation as the one shown in <xref ref-type="fig" rid="pone.0230458.g003">Fig 3</xref> should not be interpreted as shifts of individual components, since the operation on a single component resonates on the whole simplex [<xref ref-type="bibr" rid="pone.0230458.ref040">40</xref>]. For instance, an offset in the simplex <bold><italic>S</italic></bold> (N, P, K, Ca, Mg, Fv) composition following the increase by 20% (theoretically) of N and P clr values is displayed on <xref ref-type="fig" rid="pone.0230458.g004">Fig 4</xref>. The K, Ca and Mg concentrations seemed more stable with respect to the others. Although P clr values have been increased, P proportion decreased globally for the new equilibrium of the simplex. The offset was higher for the selected components followed by the filling value (Fv).</p>
+<fig id="pone.0230458.g004" position="float">
+<object-id pub-id-type="doi">10.1371/journal.pone.0230458.g004</object-id>
+<label>Fig 4</label>
+<caption>
+<title>Effect of the perturbation of N and P clr coordinates on the other element proportions.</title>
+<p>‘Observation’ stands for the element’s original proportion, ‘Perturbation’ designates the new proportion after the ‘Observed’ vector’s clr value was offset. Greyed boxplots plot distribution of perturbed elements of the simplex.</p>
+</caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.g004" xlink:type="simple"/>
+</fig>
+<p>Perturbation (as defined in <xref ref-type="disp-formula" rid="pone.0230458.e003">Eq 3</xref>) is the measure of compositional change from one composition to another [<xref ref-type="bibr" rid="pone.0230458.ref037">37</xref>]. Because foliar composition belongs to compositional data family, the <xref ref-type="fig" rid="pone.0230458.g004">Fig 4</xref> illustrates the principle that changing a proportion of such data affects at least another proportion of the simplex [<xref ref-type="bibr" rid="pone.0230458.ref016">16</xref>]. The result displayed variable offsets for other elements, decreasing or increasing to reach another balance in the simplex.</p>
+</sec>
+</sec>
+<sec id="sec018" sec-type="conclusions">
+<title>5 Conclusion</title>
+<p>Since the concept of compositional data analysis was applied to plant tissues, several studies classified plant species and cultivars using multivariate analysis of nutrients compositions. This study is, to our knowledge, the third (following Parent et al. [<xref ref-type="bibr" rid="pone.0230458.ref049">49</xref>] and Hernandes et al. [<xref ref-type="bibr" rid="pone.0230458.ref010">10</xref>]) to use statistical tools to address the differential nutrition of potato cultivars using combination of nutrient concentrations in the diagnostic leaf, and the first using tools of machine learning to predict tuber marketable yield. The potato ionomes showed some dissimilarities in principle components analysis, but not compelling to separate definite density-based clusters between cultivars on the basis of the clr values. However, the ionome showed a determinant effect on tubers yield. Used as predictors in machine learning tools, clr variables showed diagnostic potential to detect in-season nutrient imbalance to address objectively the differential response of cultivars to fertilization. The perturbation vector of the leaf compositional space could indicate cultivar sensitivity to fertilization and address specific problems of nutrient imbalance in new cultivars. Tissue testing remains an informative, diagnostic and preventive tool with real-world applications for growers in evaluating the effectiveness of their nutrient management program. When using the right interpretation, this timely and correct tissue testing helps diagnose the presence and magnitude of suspected nutrient deficiencies. By using the compositional perturbation vector involving interactions among nutrients, our study provided a useful tool in potato precision fertilization in Quebec. The perturbation vector can help identify limiting nutrients requiring correcting measures as a season progresses or for subsequent seasons. Moreover, our study implicitly provided robust multi-nutrient norms for potato crops, gathering more cultivars of different maturity classes than the previous works. These norms are sets of true-negative or nutritionally-balanced compositions per cultivar (enchanting islands) with high-yield potential. More data are needed to fine-tune the models, especially for poorly-documented cultivars. New algorithms, other sampling methods and model quality measures could be tested to deal with the problem of small-data and imbalanced classification. Further studies extending predictive features to site-specific conditions could improve the diagnosis with a site- and cultivar-specific nutrient diagnosis model.</p>
+</sec>
+<sec id="sec019">
+<title>Supporting information</title>
+<supplementary-material id="pone.0230458.s001" mimetype="text/csv" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.s001" xlink:type="simple">
+<label>S1 Table</label>
+<caption>
+<title>Quebec potato leaves ionome data set.</title>
+<p>raw_leaf_df.csv file available online in data repository at <ext-link ext-link-type="uri" xlink:href="https://git.io/Jvt2r" xlink:type="simple">https://git.io/Jvt2r</ext-link>.</p>
+<p>(CSV)</p>
+</caption>
+</supplementary-material>
+<supplementary-material id="pone.0230458.s002" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.s002" xlink:type="simple">
+<label>S2 Table</label>
+<caption>
+<title>Potato data set used for cluster analysis.</title>
+<p>(DOCX)</p>
+</caption>
+</supplementary-material>
+<supplementary-material id="pone.0230458.s003" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.s003" xlink:type="simple">
+<label>S3 Table</label>
+<caption>
+<title>True negatives mean clr values for cultivars.</title>
+<p>(DOCX)</p>
+</caption>
+</supplementary-material>
+</sec>
+</body>
+<back>
+<ref-list>
+<title>References</title>
+<ref id="pone.0230458.ref001"><label>1</label><mixed-citation publication-type="other" xlink:type="simple">CFIA. Potato plants characteristics, maturity. Canadian Food Inspection Agency: Canadian Food Inspection Agency; 2015 [Available from: <ext-link ext-link-type="uri" xlink:href="http://www.inspection.gc.ca/plants/potatoes/characteristics/eng/1326490397702/1326490477981#mature" xlink:type="simple">http://www.inspection.gc.ca/plants/potatoes/characteristics/eng/1326490397702/1326490477981#mature</ext-link>.</mixed-citation></ref>
+<ref id="pone.0230458.ref002"><label>2</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Eschemback</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Kawakami</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Melo</surname> <given-names>PEd</given-names></name>. <article-title>Performance of modern and old, European and national potato cultivars in different environments.</article-title> <source>Horticultura Brasileira</source>. <year>2017</year>;<volume>35</volume>:<fpage>377</fpage>–<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref003"><label>3</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Kawakami</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Iwama</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Jitsuyama</surname> <given-names>Y</given-names></name>, <name name-style="western"><surname>Zheng</surname> <given-names>X</given-names></name>. <article-title>Effect of cultivar maturity period on the growth and yield of potato plants grown from microtubers and conventional seed tubers</article-title>. <source>American Journal of Potato Research</source>. <year>2004</year>;<volume>81</volume>(<issue>5</issue>):<fpage>327</fpage>–<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref004"><label>4</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Söğüt</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Öztürk</surname> <given-names>F</given-names></name>. <article-title>Effects of harvesting time on some yield and quality traits of different maturing potato cultivars</article-title>. <source>African Journal of Biotechnology</source>. <year>2011</year>;<volume>10</volume>(<issue>38</issue>):<fpage>7349</fpage>–<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref005"><label>5</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Saric</surname> <given-names>MR</given-names></name>. <article-title>Theoretical and practical approaches to the genetic specificity of mineral-nutrition of plants.</article-title> <source>Plant and Soil</source>. <year>1983</year>;<volume>72</volume>(<issue>2–3</issue>):<fpage>137</fpage>–<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref006"><label>6</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zebarth</surname> <given-names>BJ</given-names></name>, <name name-style="western"><surname>Tai</surname> <given-names>HL</given-names></name>, <name name-style="western"><surname>Luo</surname> <given-names>SN</given-names></name>, <name name-style="western"><surname>Millard</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>De Koeyer</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Li</surname> <given-names>XQ</given-names></name>, <etal>et al</etal>. <article-title>Differential gene expression as an indicator of nitrogen sufficiency in field-grown potato plants</article-title>. <source>Plant and Soil</source>. <year>2011</year>;<volume>345</volume>(<issue>1–2</issue>):<fpage>387</fpage>–<lpage>400</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref007"><label>7</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Sattelmacher</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Klotz</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Marschner</surname> <given-names>H</given-names></name>. <article-title>Influence of the nitrogen level on root growth and morphology of two potato varieties differing in nitrogen acquisition.</article-title> <source>Plant and soil.</source> <year>1990</year>;<volume>123</volume>(<issue>2</issue>):<fpage>131</fpage>–<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref008"><label>8</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Lahner</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Gong</surname> <given-names>JM</given-names></name>, <name name-style="western"><surname>Mahmoudian</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Smith</surname> <given-names>EL</given-names></name>, <name name-style="western"><surname>Abid</surname> <given-names>KB</given-names></name>, <name name-style="western"><surname>Rogers</surname> <given-names>EE</given-names></name>, <etal>et al</etal>. <article-title>Genomic scale profiling of nutrient and trace elements in Arabidopsis thaliana</article-title>. <source>Nature Biotechnology</source>. <year>2003</year>;<volume>21</volume>(<issue>10</issue>):<fpage>1215</fpage>–<lpage>21</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/nbt865" xlink:type="simple">10.1038/nbt865</ext-link></comment> <object-id pub-id-type="pmid">12949535</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref009"><label>9</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Salt</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Baxter</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Lahner</surname> <given-names>B</given-names></name>. <article-title>Ionomics and the study of the plant ionome</article-title>. <source>Annual Review of Plant Biology</source>. <year>2008</year>;<volume>59</volume>:<fpage>709</fpage>–<lpage>33</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1146/annurev.arplant.59.032607.092942" xlink:type="simple">10.1146/annurev.arplant.59.032607.092942</ext-link></comment> <object-id pub-id-type="pmid">18251712</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref010"><label>10</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hernandes</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>S-É</given-names></name>, <name name-style="western"><surname>Veillette</surname> <given-names>J-P</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Leblanc</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Roy</surname> <given-names>G</given-names></name>, <etal>et al</etal>. <source>Compositional meta-analysis of the nutrient profile of potato cultivars</source>. <year>2011</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref011"><label>11</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>White</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Broadley</surname> <given-names>MR</given-names></name>, <name name-style="western"><surname>Thompson</surname> <given-names>JA</given-names></name>, <name name-style="western"><surname>McNicol</surname> <given-names>JW</given-names></name>, <name name-style="western"><surname>Crawley</surname> <given-names>MJ</given-names></name>, <name name-style="western"><surname>Poulton</surname> <given-names>PR</given-names></name>, <etal>et al</etal>. <article-title>Testing the distinctness of shoot ionomes of angiosperm families using the Rothamsted Park Grass Continuous Hay Experiment</article-title>. <source>New Phytologist</source>. <year>2012</year>;<volume>196</volume>(<issue>1</issue>):<fpage>101</fpage>–<lpage>9</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/j.1469-8137.2012.04228.x" xlink:type="simple">10.1111/j.1469-8137.2012.04228.x</ext-link></comment> <object-id pub-id-type="pmid">22803633</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref012"><label>12</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Natale</surname> <given-names>W</given-names></name>. <article-title>Plant ionome diagnosis using sound balances: case study with mango (Mangifera Indica).</article-title> <source>Frontiers in plant science</source>. <year>2013</year>;<volume>4</volume>:<fpage>1</fpage>–<lpage>12</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3389/fpls.2013.00001" xlink:type="simple">10.3389/fpls.2013.00001</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0230458.ref013"><label>13</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Egozcue</surname> <given-names>JJ</given-names></name>, <name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Hernandes</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Lapointe</surname> <given-names>L</given-names></name>, <etal>et al</etal>. <article-title>The plant ionome revisited by the nutrient balance concept</article-title>. <source>Frontiers in Plant Science</source>. <year>2013</year>;<volume>4</volume>.</mixed-citation></ref>
+<ref id="pone.0230458.ref014"><label>14</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Marschner</surname> <given-names>H</given-names></name>. <source>Diagnosis of deficiency and toxicity of mineral nutrients</source>. In: <name name-style="western"><surname>Marschner</surname> <given-names>H</given-names></name>, editor. <chapter-title>Mineral Nutrition of Higher Plants</chapter-title>. <edition>2e ed</edition>: <publisher-name>Academic Press</publisher-name>, <publisher-loc>London</publisher-loc>; <year>1995</year>. p. <fpage>461</fpage>–<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref015"><label>15</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Jones</surname> <given-names>JJB</given-names></name>, <name name-style="western"><surname>Wolf</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Mills</surname> <given-names>HA</given-names></name>. <source>Plant analysis handbook</source>. <chapter-title>A practical sampling, preparation, analysis, and interpretation guide</chapter-title>: <publisher-name>Micro-Macro Publishing, Inc.</publisher-name>; <year>1991</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref016"><label>16</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Aitchison</surname> <given-names>J</given-names></name>. <source>The statistical analysis of compositional data</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Chapman and Hall</publisher-name>. <year>1986</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref017"><label>17</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dumenil</surname> <given-names>LC</given-names></name>. <source>Relationship between the chemical composition of corn leaves and yield responses from nitrogen and phosphorus fertilizer Iowa State University Capstones</source>; <year>1958</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref018"><label>18</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>McKenzie</surname> <given-names>RH</given-names></name>, <name name-style="western"><surname>Stewart</surname> <given-names>JWB</given-names></name>, <name name-style="western"><surname>Dormaar</surname> <given-names>JF</given-names></name>, <name name-style="western"><surname>Schaalje</surname> <given-names>GB</given-names></name>. <article-title>Long-term crop rotation and fertilizer effects on phosphorus transformations: I. In a Chernozemic soil</article-title>. <source>Canadian Journal of Soil Science</source>. <year>1992</year>;<volume>72</volume>(<issue>4</issue>):<fpage>569</fpage>–<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref019"><label>19</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>McKenzie</surname> <given-names>R</given-names></name>. <article-title>Crop nutrition and fertilizer requirements</article-title>. <source>Alberta Agriculture, Food and Rural Development Lethbridge.</source> <year>1998</year>:<fpage>1</fpage>–<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref020"><label>20</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Baxter</surname> <given-names>I</given-names></name>. <article-title>Should we treat the ionome as a combination of individual elements, or should we be deriving novel combined traits?</article-title> <source>Journal of Experimental Botany</source>. <year>2015</year>;<volume>66</volume>(<issue>8</issue>):<fpage>2127</fpage>–<lpage>31</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1093/jxb/erv040" xlink:type="simple">10.1093/jxb/erv040</ext-link></comment> <object-id pub-id-type="pmid">25711709</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref021"><label>21</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Pawlowsky-Glahn</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Buccianti</surname> <given-names>A</given-names></name>. <source>Compositional data analysis. Theory and applications</source>: <publisher-name>A John Wiley &amp; Sons, Ltd, Publication</publisher-name>; <year>2011</year>. <fpage>378</fpage> p.</mixed-citation></ref>
+<ref id="pone.0230458.ref022"><label>22</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Tolosana-Delgado</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Van Den Boogart</surname> <given-names>KG</given-names></name>. <chapter-title>Linear models with compositions in R</chapter-title>. In: <name name-style="western"><surname>Pawlowsky-Glahn</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Buccianti</surname> <given-names>A</given-names></name>, editors. <source>Compositional data analysis: Theory and applications</source>: (<publisher-loc>New York</publisher-loc>: <publisher-name>John Wiley and Sons</publisher-name>); <year>2011</year>. p. <fpage>356</fpage>–<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref023"><label>23</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Dafir</surname> <given-names>M</given-names></name>. <article-title>A theoretical concept of compositional nutrient diagnosis</article-title>. <source>Journal of the American Society for Horticultural Science</source>. <year>1992</year>;<volume>117</volume>(<issue>2</issue>):<fpage>239</fpage>–<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref024"><label>24</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>de Deus</surname> <given-names>JAL</given-names></name>, <name name-style="western"><surname>Neves</surname> <given-names>JCL</given-names></name>, <name name-style="western"><surname>Correa</surname> <given-names>MCD</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Natale</surname> <given-names>W</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>. <article-title>Balance design for robust foliar nutrient diagnosis of "Prata" banana (Musa spp.).</article-title> <source>Scientific Reports</source>. <year>2018</year>;<volume>8</volume>:<fpage>1</fpage>–<lpage>7</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/s41598-017-17765-5" xlink:type="simple">10.1038/s41598-017-17765-5</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0230458.ref025"><label>25</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Nicolas</surname> <given-names>O</given-names></name>, <name name-style="western"><surname>Charles</surname> <given-names>MT</given-names></name>, <name name-style="western"><surname>Jennie</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Toussaint</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Beaulieu</surname> <given-names>C</given-names></name>. <article-title>The ionomics of lettuce infected by Xanthomonas campestris pv. vitians</article-title>. <source>Frontiers in Plant Science</source>. <year>2019</year>;<volume>10</volume>:<fpage>1</fpage>–<lpage>10</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3389/fpls.2019.00001" xlink:type="simple">10.3389/fpls.2019.00001</ext-link></comment></mixed-citation></ref>
+<ref id="pone.0230458.ref026"><label>26</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Melo</surname> <given-names>GW</given-names></name>, <name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Brunetto</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Lattuada</surname> <given-names>DS</given-names></name>. <article-title>Discriminant analysis in the selection of groups of peach cultivars</article-title>. In: <name name-style="western"><surname>Mimmo</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Pii</surname> <given-names>Y</given-names></name>, <name name-style="western"><surname>Scandellari</surname> <given-names>F</given-names></name>, editors. <source>Viii International Symposium on Mineral Nutrition of Fruit Crops. Acta Horticulturae</source>. 12172018. p. <fpage>335</fpage>–<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref027"><label>27</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Prater</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Scott</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Lance</surname> <given-names>SL</given-names></name>, <name name-style="western"><surname>Nunziata</surname> <given-names>SO</given-names></name>, <name name-style="western"><surname>Sherman</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Tomczyk</surname> <given-names>N</given-names></name>, <etal>et al</etal>. <article-title>Understanding variation in salamander ionomes: A nutrient balance approach</article-title>. <source>Freshwater Biology</source>. <year>2019</year>;<volume>64</volume>(<issue>2</issue>):<fpage>294</fpage>–<lpage>305</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref028"><label>28</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Leite</surname> <given-names>MLC</given-names></name>, <name name-style="western"><surname>Prinelli</surname> <given-names>F</given-names></name>. <article-title>A compositional data perspective on studying the associations between macronutrient balances and diseases</article-title>. <source>European Journal of Clinical Nutrition</source>. <year>2017</year>;<volume>71</volume>(<issue>12</issue>):<fpage>1365</fpage>–<lpage>9</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/ejcn.2017.126" xlink:type="simple">10.1038/ejcn.2017.126</ext-link></comment> <object-id pub-id-type="pmid">28853741</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref029"><label>29</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Leite</surname> <given-names>MLC</given-names></name>. <article-title>Applying compositional data methodology to nutritional epidemiology.</article-title> <source>Statistical Methods in Medical Research</source>. <year>2016</year>;<volume>25</volume>(<issue>6</issue>):<fpage>3057</fpage>–<lpage>65</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1177/0962280214560047" xlink:type="simple">10.1177/0962280214560047</ext-link></comment> <object-id pub-id-type="pmid">25411321</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref030"><label>30</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Westermann</surname> <given-names>DT</given-names></name>, <name name-style="western"><surname>Davis</surname> <given-names>JR</given-names></name>. <article-title>Potato nutritional management changes and challenges into the next century</article-title>. <source>American Potato Journal</source>. <year>1992</year>;<volume>69</volume>(<issue>11</issue>):<fpage>753</fpage>–<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref031"><label>31</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Mills HAJJ</surname> <given-names>Walsh LMB</given-names></name>, <name name-style="western"><surname>James</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>CottenieE</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Faithfull</surname> <given-names>NT</given-names></name>, <name name-style="western"><surname>Larrahondo</surname> <given-names>JE</given-names></name>, <etal>et al</etal>. <source>Plant analysis handbook II: a practical preparation, analysis, and interpretation guide</source>: <publisher-name>Potash and Phosphate Institute</publisher-name>; <year>1996</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref032"><label>32</label><mixed-citation publication-type="other" xlink:type="simple">Hahsler M, Piekenbrock M, Arya S, Mount D. dbscan: Density based clustering of applications with noise (DBSCAN) and related algorithms. R package version 1.1–3. 2017.</mixed-citation></ref>
+<ref id="pone.0230458.ref033"><label>33</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>James</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Witten</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Hastie</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Tibshirani</surname> <given-names>R</given-names></name>. <source>An introduction to statistical learning-with applications in R</source>. <publisher-loc>New York, NY</publisher-loc>: <publisher-name>Springer</publisher-name>; <year>2013</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref034"><label>34</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Liaw</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Wiener</surname> <given-names>M</given-names></name>. <article-title>Classification and regression by randomForest.</article-title> <source>R news</source>. <year>2002</year>;<volume>2</volume>(<issue>3</issue>):<fpage>18</fpage>–<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref035"><label>35</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Breiman</surname> <given-names>L</given-names></name>. <source>Manual on setting up, using, and understanding random forests v3. 1</source>. <publisher-name>Statistics Department University of California Berkeley</publisher-name>, <publisher-loc>CA, USA</publisher-loc>. <year>2002</year>;<volume>1</volume>:<fpage>58</fpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref036"><label>36</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Swets</surname> <given-names>JA</given-names></name>. <article-title>Measuring the accuracy of diagnostic systems</article-title>. <source>Science</source>. <year>1988</year>;<volume>240</volume>(<issue>4857</issue>):<fpage>1285</fpage>–<lpage>93</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1126/science.3287615" xlink:type="simple">10.1126/science.3287615</ext-link></comment> <object-id pub-id-type="pmid">3287615</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref037"><label>37</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Aitchison</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Ng</surname> <given-names>KW</given-names></name>. <article-title>The role of perturbation in compositional data analysis.</article-title> <source>Statistical Modelling.</source> <year>2005</year>;<volume>5</volume>(<issue>2</issue>):<fpage>173</fpage>–<lpage>85</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref038"><label>38</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Monna</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Marques</surname> <given-names>AN</given-names></name>, <name name-style="western"><surname>Guillon</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Losno</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Couette</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Navarro</surname> <given-names>N</given-names></name>, <etal>et al</etal>. <article-title>Perturbation vectors to evaluate air quality using lichens and bromeliads: a Brazilian case study</article-title>. <source>Environmental Monitoring and Assessment</source>. <year>2017</year>;<volume>189</volume>(<issue>11</issue>).</mixed-citation></ref>
+<ref id="pone.0230458.ref039"><label>39</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Egozcue</surname> <given-names>JJ</given-names></name>, <name name-style="western"><surname>Pawlowsky-Glahn</surname> <given-names>V</given-names></name>. <source>Simplicial geometry for compositional data</source>. In: <name name-style="western"><surname>Buccianti</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>MateuFigueras</surname> <given-names>GH</given-names></name>, <name name-style="western"><surname>GlahnPawlowsky</surname> <given-names>V</given-names></name>, editors. <chapter-title>Compositional Data Analysis in the Geosciences: From Theory to Practice</chapter-title>. <publisher-name>Geological Society Special Publication</publisher-name>. 2642006. p. <fpage>145</fpage>–<lpage>59</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref040"><label>40</label><mixed-citation publication-type="other" xlink:type="simple">Parent SE. Why we should use balances and machine learning to diagnose ionomes. Authorea [Internet]. 2020. Available from: <ext-link ext-link-type="uri" xlink:href="https://www.authorea.com/users/23640/articles/281937-why-we-should-use-balances-and-machine-learning-to-diagnose-ionomes" xlink:type="simple">https://www.authorea.com/users/23640/articles/281937-why-we-should-use-balances-and-machine-learning-to-diagnose-ionomes</ext-link>.</mixed-citation></ref>
+<ref id="pone.0230458.ref041"><label>41</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hron</surname> <given-names>K</given-names></name>. <article-title>Analytical representation of ellipses in the Aitchison geometry and its application.</article-title> <source>Acta Universitatis Palackianae Olomucensis Facultas Rerum Naturalium Mathematica</source>. <year>2009</year>;<volume>48</volume>(<issue>1</issue>):<fpage>53</fpage>–<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref042"><label>42</label><mixed-citation publication-type="book" xlink:type="simple"><collab>R Core Team</collab>. <source>R: A language and environment for statistical computing.</source> <publisher-name>R Foundation for Statistical Computing</publisher-name>, <publisher-loc>Vienna, Austria</publisher-loc>. <year>2019</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref043"><label>43</label><mixed-citation publication-type="other" xlink:type="simple">Van den Boogaart KG, Raimon T, Bren M. compositions: compositional data analysis. R package version 1.40–1. 2014.</mixed-citation></ref>
+<ref id="pone.0230458.ref044"><label>44</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Filzmoser</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Hron</surname> <given-names>K</given-names></name>. <chapter-title>“Robust statistical analysis</chapter-title>. Chapter 5. In: <name name-style="western"><surname>Pawlowsky-Glahn</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Buccianti</surname> <given-names>A</given-names></name>, editors. <source>Compositional Data Analysis: Theory and Applications</source>: <publisher-name>John Wiley and Sons</publisher-name>, <publisher-loc>New York, NY</publisher-loc>; <year>2011</year>. p. <fpage>59</fpage>–<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref045"><label>45</label><mixed-citation publication-type="other" xlink:type="simple">Filzmoser P, Gschwandtner M. mvoutlier: Multivariate Outlier Detection Based on Robust Methods. R package version 2.0.9. 2018.</mixed-citation></ref>
+<ref id="pone.0230458.ref046"><label>46</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dray</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Dufour</surname> <given-names>AB</given-names></name>. <article-title>The ade4 package: implementing the duality diagram for ecologists</article-title>. <source>Journal of Statistical Software</source>. <year>2007</year>;<volume>22</volume>(<issue>4</issue>):<fpage>1</fpage>–<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref047"><label>47</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Kuhn</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Wing</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Weston</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Williams</surname> <given-names>A</given-names></name>. <source>Caret package: classification and regression training Journal of Statistical Software</source>. <year>2008</year>;<volume>28</volume>(<issue>5</issue>):<fpage>1</fpage>–<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref048"><label>48</label><mixed-citation publication-type="other" xlink:type="simple">Statistics Canada. Area, production and farm value of potatoes 2017 [Available from: <ext-link ext-link-type="uri" xlink:href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035801&amp;pickMembers%5B0%5D=1.6&amp;request_locale=en" xlink:type="simple">https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035801&amp;pickMembers%5B0%5D=1.6&amp;request_locale=en</ext-link>.</mixed-citation></ref>
+<ref id="pone.0230458.ref049"><label>49</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Cambouris</surname> <given-names>AN</given-names></name>, <name name-style="western"><surname>Muhawenimana</surname> <given-names>A</given-names></name>. <article-title>Multivariate diagnosis of nutrient imbalance in potato crops</article-title>. <source>Soil Science Society of America Journal</source>. <year>1994</year>;<volume>58</volume>(<issue>5</issue>):<fpage>1432</fpage>–<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref050"><label>50</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zebarth</surname> <given-names>BJ</given-names></name>, <name name-style="western"><surname>Karemangingo</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Scott</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Savoie</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Moreau</surname> <given-names>G</given-names></name>. <article-title>Nitrogen management for potato: general fertilizer recommendations</article-title>. <source>New-Brunswick Ministry of Agriculture, Fisheries and Aquaculture, Fredericton, NB, Canada.</source> <year>2007</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref051"><label>51</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Huang</surname> <given-names>XY</given-names></name>, <name name-style="western"><surname>Salt</surname> <given-names>DE</given-names></name>. <article-title>Plant Ionomics: From Elemental Profiling to Environmental Adaptation.</article-title> <source>Molecular Plant.</source> <year>2016</year>;<volume>9</volume>(<issue>6</issue>):<fpage>787</fpage>–<lpage>97</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.molp.2016.05.003" xlink:type="simple">10.1016/j.molp.2016.05.003</ext-link></comment> <object-id pub-id-type="pmid">27212388</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref052"><label>52</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hochmuth</surname> <given-names>GJ</given-names></name>, <name name-style="western"><surname>Maynard</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Vavrina</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Hanlon</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Simonne</surname> <given-names>E</given-names></name>. <source>Plant tissue analysis and interpretation for vegetable crops in Florida</source>. <year>2004</year>. p. <fpage>1</fpage>–<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref053"><label>53</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Cottenie</surname> <given-names>A</given-names></name>. <article-title>Soil and plant testing as a basis of fertilizer recommendations.</article-title> <source>FAO Soils Bulletin</source>. <year>1980</year>;<volume>38</volume>(<issue>2</issue>):<fpage>1</fpage>–<lpage>118</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref054"><label>54</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>White</surname> <given-names>PJ</given-names></name>, <name name-style="western"><surname>Wheatley</surname> <given-names>RE</given-names></name>, <name name-style="western"><surname>Hammond</surname> <given-names>JP</given-names></name>, <name name-style="western"><surname>Zhang</surname> <given-names>K</given-names></name>. <article-title>Minerals, soils and roots</article-title>. <source>Potato Biology and Biotechnology</source>: Elsevier; <year>2007</year>. p. <fpage>739</fpage>–<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref055"><label>55</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Giletto</surname> <given-names>CM</given-names></name>, <name name-style="western"><surname>Echeverría</surname> <given-names>HE</given-names></name>. <article-title>Critical nitrogen dilution curve in processing potato cultivars</article-title>. <source>American Journal of Plant Sciences</source>. <year>2015</year>;<volume>6</volume>(<issue>19</issue>):<fpage>3144</fpage>–<lpage>56</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref056"><label>56</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Natale</surname> <given-names>W</given-names></name>, <name name-style="western"><surname>Lima Neto</surname> <given-names>AJ</given-names></name>, <name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>L-É</given-names></name>, <name name-style="western"><surname>Corrêa</surname> <given-names>MCM</given-names></name>. <article-title>Mineral nutrition evolution in the formation of fruit tree rootstocks and seedlings</article-title>. <source>Revista Brasileira de Fruticultura</source>. <year>2018</year>;<volume>40</volume>(<issue>6</issue>):(e-133).</mixed-citation></ref>
+<ref id="pone.0230458.ref057"><label>57</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Legendre</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Legendre</surname> <given-names>L</given-names></name>. <chapter-title>Cluster analysis</chapter-title>. In: <name name-style="western"><surname>Legendre</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Legendre</surname> <given-names>L</given-names></name>, editors. <source>Developments in environmental modelling Numerical ecology</source>. 24: <publisher-name>Elsevier</publisher-name>; <year>2012</year>. p. <fpage>337</fpage>–<lpage>424</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref058"><label>58</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Borcard</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Gillet</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Legendre</surname> <given-names>P</given-names></name>. <source>Numerical ecology with R</source>: <publisher-name>Springer</publisher-name>; <year>2018</year>.</mixed-citation></ref>
+<ref id="pone.0230458.ref059"><label>59</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Andrews</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Raven</surname> <given-names>JA</given-names></name>, <name name-style="western"><surname>Lea</surname> <given-names>PJ</given-names></name>. <article-title>Do plants need nitrate? The mechanisms by which nitrogen form affects plants</article-title>. <source>Annals of Applied Biology</source>. <year>2013</year>;<volume>163</volume>(<issue>2</issue>):<fpage>174</fpage>–<lpage>99</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref060"><label>60</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Sikora</surname> <given-names>FJ</given-names></name>, <name name-style="western"><surname>Howe</surname> <given-names>PS</given-names></name>, <name name-style="western"><surname>Hill</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Reid</surname> <given-names>DC</given-names></name>, <name name-style="western"><surname>Harover</surname> <given-names>DE</given-names></name>. <article-title>Comparison of colorimetric and ICP determination of phosphorus in Mehlich3 soil extracts</article-title>. <source>Communications in Soil Science and Plant Analysis</source>. <year>2005</year>;<volume>36</volume>(<issue>7–8</issue>):<fpage>875</fpage>–<lpage>87</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref061"><label>61</label><mixed-citation publication-type="other" xlink:type="simple">Ivanov K, Zaprjanova P, Angelova V, Bekjarov G, Dospatliev L, editors. ICP determination of phosphorous in soils and plants. 19th World Congress of Soil Science, Soil Solutions for a Changing World; 2010.</mixed-citation></ref>
+<ref id="pone.0230458.ref062"><label>62</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Adesanwo</surname> <given-names>OO</given-names></name>, <name name-style="western"><surname>Ige</surname> <given-names>DV</given-names></name>, <name name-style="western"><surname>Thibault</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Flaten</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Akinremi</surname> <given-names>W</given-names></name>. <article-title>Comparison of Colorimetric and ICP Methods of Phosphorus Determination in Soil Extracts</article-title>. <source>Communications in Soil Science and Plant Analysis</source>. <year>2013</year>;<volume>44</volume>(<issue>21</issue>):<fpage>3061</fpage>–<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref063"><label>63</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Valkama</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Uusitalo</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Ylivainio</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Virkajarvi</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Turtola</surname> <given-names>E</given-names></name>. <article-title>Phosphorus fertilization: a meta-analysis of 80 years of research in Finland</article-title>. <source>Agriculture Ecosystems &amp; Environment</source>. <year>2009</year>;<volume>130</volume>(<issue>3–4</issue>):<fpage>75</fpage>–<lpage>85</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref064"><label>64</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Hollander</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Wolfe</surname> <given-names>DA</given-names></name>, <name name-style="western"><surname>Chicken</surname> <given-names>E</given-names></name>. <source>Nonparametric statistical methods</source>. Third ed. <publisher-loc>Hoboken, New Jersey</publisher-loc>: <publisher-name>John Wiley &amp; Sons, Inc</publisher-name>; <year>2013</year>. <fpage>837</fpage> p.</mixed-citation></ref>
+<ref id="pone.0230458.ref065"><label>65</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Stalham</surname> <given-names>MA</given-names></name>, <name name-style="western"><surname>Allen</surname> <given-names>EJ</given-names></name>, <name name-style="western"><surname>Herry</surname> <given-names>FX</given-names></name>. <article-title>Effects of soil compaction on potato growth and its removal by cultivation.</article-title> <source>Research review</source>. <year>2005</year>(<issue>R261</issue>):<fpage>1</fpage>–<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref066"><label>66</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Boiteau</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Goyer</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Rees</surname> <given-names>HW</given-names></name>, <name name-style="western"><surname>Zebarth</surname> <given-names>BJ</given-names></name>. <article-title>Differentiation of potato ecosystems on the basis of relationships among physical, chemical and biological soil parameters</article-title>. <source>Canadian Journal of Soil Science</source>. <year>2014</year>;<volume>94</volume>(<issue>4</issue>):<fpage>463</fpage>–<lpage>76</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref067"><label>67</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zebarth</surname> <given-names>BJ</given-names></name>, <name name-style="western"><surname>Leclerc</surname> <given-names>Y</given-names></name>, <name name-style="western"><surname>Moreau</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Botha</surname> <given-names>E</given-names></name>. <article-title>Rate and timing of nitrogen fertilization of Russet Burbank potato: Yield and processing quality</article-title>. <source>Canadian Journal of Plant Science</source>. <year>2004</year>;<volume>84</volume>(<issue>3</issue>):<fpage>855</fpage>–<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref068"><label>68</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Rich</surname> <given-names>AE</given-names></name>. <source>Potato diseases.</source> <publisher-loc>New York</publisher-loc>: <publisher-name>Academic Press</publisher-name>; <year>1983</year>. <volume>xiv</volume>, <fpage>238</fpage> p p.</mixed-citation></ref>
+<ref id="pone.0230458.ref069"><label>69</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Herman</surname> <given-names>DJ</given-names></name>, <name name-style="western"><surname>Knowles</surname> <given-names>LO</given-names></name>, <name name-style="western"><surname>Knowles</surname> <given-names>NR</given-names></name>. <article-title>Heat stress affects carbohydrate metabolism during cold-induced sweetening of potato (Solanum tuberosum L.).</article-title> <source>Planta</source>. <year>2017</year>;<volume>245</volume>(<issue>3</issue>):<fpage>563</fpage>–<lpage>82</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/s00425-016-2626-z" xlink:type="simple">10.1007/s00425-016-2626-z</ext-link></comment> <object-id pub-id-type="pmid">27904974</object-id></mixed-citation></ref>
+<ref id="pone.0230458.ref070"><label>70</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>, <name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Hernandes</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Natale</surname> <given-names>W</given-names></name>. <source>Nutrient balance as paradigm of plant and soil chemometrics</source>. Chapter 4. In: <name name-style="western"><surname>Issaka</surname> <given-names>RN</given-names></name>, editor. <publisher-loc>Soil Fertility</publisher-loc>: <publisher-name>Tech Publ, NY</publisher-name>; <year>2012</year>. p. <fpage>83</fpage>–<lpage>114</lpage>.</mixed-citation></ref>
+<ref id="pone.0230458.ref071"><label>71</label><mixed-citation publication-type="book" xlink:type="simple"><name name-style="western"><surname>Kuhn</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Johnson</surname> <given-names>K</given-names></name>. <source>Applied predictive modeling</source>. <publisher-loc>New York, NY</publisher-loc>: <publisher-name>Springer</publisher-name>; <year>2013</year>. Available from: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1007/978-1-4614-6849-3" xlink:type="simple">http://dx.doi.org/10.1007/978-1-4614-6849-3</ext-link>.</mixed-citation></ref>
+<ref id="pone.0230458.ref072"><label>72</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Brownlee</surname> <given-names>J</given-names></name>. <article-title>Imbalanced classification with Python: better metrics, balance skewed classes, cost-sensitive learning.</article-title> <source>mistery Ml</source>, editor<year>2020</year>. <fpage>463</fpage> p.</mixed-citation></ref>
+<ref id="pone.0230458.ref073"><label>73</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Campbell</surname> <given-names>CR</given-names></name>. <source>Reference sufficiency ranges for plant analysis in the southern region of the United States</source>. SAAESD, editor: SAAESD; <year>2000</year>. 134 p.</mixed-citation></ref>
+<ref id="pone.0230458.ref074"><label>74</label><mixed-citation publication-type="other" xlink:type="simple">Rozane DE, Mattos Junior Dd, Parent SE, Natale W, Parent LE, editors. Compositional meta-analysis of citrus varieties in the state of São Paulo, Brazil. 4th International Workshop on Compositional Data Analysis; 2011; Saint Feliu de Giuxols, Girona, Spain.</mixed-citation></ref>
+<ref id="pone.0230458.ref075"><label>75</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Rozane</surname> <given-names>DE</given-names></name>, <name name-style="western"><surname>Mattos</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>SE</given-names></name>, <name name-style="western"><surname>Natale</surname> <given-names>W</given-names></name>, <name name-style="western"><surname>Parent</surname> <given-names>LE</given-names></name>. <article-title>Meta-analysis in the selection of groups in varieties of citrus</article-title>. <source>Communications in Soil Science and Plant Analysis</source>. <year>2015</year>;<volume>46</volume>(<issue>15</issue>):<fpage>1948</fpage>–<lpage>59</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+<sub-article article-type="aggregated-review-documents" id="pone.0230458.r001" specific-use="decision-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0230458.r001</article-id>
+<title-group>
+<article-title>Decision Letter 0</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Esker</surname>
+<given-names>Paul</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2020</copyright-year>
+<copyright-holder>Paul Esker</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0230458" document-id-type="doi" document-type="article" id="rel-obj001" link-type="peer-reviewed-article"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>0</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">27 Dec 2019</named-content>
+</p>
+<p>PONE-D-19-27444</p>
+<p>Cultivar-specific nutritional status of potato (Solanum tuberosum L.) crops</p>
+<p>PLOS ONE</p>
+<p>Dear Dr. Parent,</p>
+<p>Thank you for submitting your manuscript to PLOS ONE. After careful consideration, we feel that it has merit but does not fully meet PLOS ONE’s publication criteria as it currently stands. Therefore, we invite you to submit a revised version of the manuscript that addresses the points raised during the review process.</p>
+<p>We would appreciate receiving your revised manuscript by Feb 10 2020 11:59PM. When you are ready to submit your revision, log on to <ext-link ext-link-type="uri" xlink:href="https://www.editorialmanager.com/pone/" xlink:type="simple">https://www.editorialmanager.com/pone/</ext-link> and select the 'Submissions Needing Revision' folder to locate your manuscript file.</p>
+<p>If you would like to make changes to your financial disclosure, please include your updated statement in your cover letter.</p>
+<p>To enhance the reproducibility of your results, we recommend that if applicable you deposit your laboratory protocols in protocols.io, where a protocol can be assigned its own identifier (DOI) such that it can be cited independently in the future. For instructions see: <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols" xlink:type="simple">http://journals.plos.org/plosone/s/submission-guidelines#loc-laboratory-protocols</ext-link></p>
+<p>Please include the following items when submitting your revised manuscript:</p>
+<p><list list-type="bullet"><list-item><p>A rebuttal letter that responds to each point raised by the academic editor and reviewer(s). This letter should be uploaded as separate file and labeled 'Response to Reviewers'.</p></list-item><list-item><p>A marked-up copy of your manuscript that highlights changes made to the original version. This file should be uploaded as separate file and labeled 'Revised Manuscript with Track Changes'.</p></list-item><list-item><p>An unmarked version of your revised paper without tracked changes. This file should be uploaded as separate file and labeled 'Manuscript'.</p></list-item></list></p>
+<p>Please note while forming your response, if your article is accepted, you may have the opportunity to make the peer review history publicly available. The record will include editor decision letters (with reviews) and your responses to reviewer comments. If eligible, we will contact you to opt in or out.</p>
+<p>We look forward to receiving your revised manuscript.</p>
+<p>Kind regards,</p>
+<p>Paul Esker</p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+<p>Additional Editor Comments:</p>
+<p>This paper presents a machine learning approach to modeling tuber yields as a function of foliar ionomes. The concept is interesting and the database extensive considering time and cultivar diversity. Overall, the paper does add something new to the literature, but as indicated by the primary reviewer, revisions are required before the article is ready for publication. I would like to apologize for the delay in returning this review since there were challenges with finding reviewers, as well as having several situations where the reviewer was released from finalizing the review due to non-response. Nonetheless, both the primary reviewer and I are in agreement regarding areas for improvement for this manuscript.</p>
+<p>In my case, I was confused somewhat by the description of how trials were selected, and what the yield range was since in the methods, trials that had less than 28 Mg ha-1 were dropped from inclusion, yet the low yielding group (high versus low) averaged 24.8 Mg ha-1. I assume this means that within the selected trials, there were still many low-yielding cultivars, correct?</p>
+<p>Also, the sample sizes by cultivar were quite variable and in some cases, it appeared that there were very few of one class or the other when looking at the supplementary material. As indicated by Reviewer 1, I think this is important to provide further details or context since it may partially explain the high variation in fit by cultivar - this is not necessarily addressed well in the discussion.</p>
+<p>Some more specific observations include:</p>
+<p>Lines 229-231: Confusing statement</p>
+<p>Line 269 (and in other statements), the citation style was rather odd, with a double mention of the author.</p>
+<p>Lines 300-304: Confused with pre-selection procedure - also ties in to the question that Reviewer 1 had for lines 305-307.</p>
+<p>Lines 319-323: Seems like a transition is missing to the connect the different thoughts.</p>
+<p>Journal Requirements:</p>
+<p>When submitting your revision, we need you to address these additional requirements:</p>
+<p>1. Please ensure that your manuscript meets PLOS ONE's style requirements, including those for file naming. The PLOS ONE style templates can be found at <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/attachments/PLOSOne_formatting_sample_main_body.pdf" xlink:type="simple">http://www.plosone.org/attachments/PLOSOne_formatting_sample_main_body.pdf</ext-link> and <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/attachments/PLOSOne_formatting_sample_title_authors_affiliations.pdf" xlink:type="simple">http://www.plosone.org/attachments/PLOSOne_formatting_sample_title_authors_affiliations.pdf</ext-link></p>
+<p>2. Thank you for stating in your Funding Statement:</p>
+<p>"ZC is partly funded by the Natural Sciences and Engineering Council of Canada (CRDPJ 385199-09 and DG-2254), the Quebec Ministry of Agriculture, Fisheries and Food (IA216581), Centre SEVE, Patate Dolbec Inc., Groupe Gosselin FG, Agriparmentier Inc., Ferme Daniel Bolduc Inc., Patate Laurentienne, Ferme Bergeron-Niquet, and Patates Lac-St-Jean. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."</p>
+<p>a. Please provide an amended statement that declares *all* the funding or sources of support (whether external or internal to your organization) received during this study, as detailed online in our guide for authors at <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/submit-now" xlink:type="simple">http://journals.plos.org/plosone/s/submit-now</ext-link>.  Please also include the statement “There was no additional external funding received for this study.” in your updated Funding Statement.</p>
+<p>b. Please include your amended Funding Statement within your cover letter. We will change the online submission form on your behalf.</p>
+<p>3. Thank you for stating the following in the Competing Interests section:</p>
+<p>'The authors have declared that no competing interests exist.'</p>
+<p>We note that you received funding from commercial sources: Patate Dolbec Inc., Groupe Gosselin FG, Agriparmentier Inc., Ferme Daniel Bolduc Inc.</p>
+<p>a. Please provide an amended Competing Interests Statement that explicitly states this commercial funder, along with any other <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/static/competing.action" xlink:type="simple">relevant declarations</ext-link> relating to employment, consultancy, patents, products in development, marketed products, etc.</p>
+<p>Within this Competing Interests Statement, please confirm that this does not alter your adherence to all PLOS ONE policies on sharing data and materials by including the following statement: "This does not alter our adherence to PLOS ONE policies on sharing data and materials.” (as detailed online in our guide for authors <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/competing-interests" xlink:type="simple">http://journals.plos.org/plosone/s/competing-interests</ext-link>).  If there are restrictions on sharing of data and/or materials, please state these. Please note that we cannot proceed with consideration of your article until this information has been declared.</p>
+<p>b. Please include your amended Competing Interests Statement within your cover letter. We will change the online submission form on your behalf.</p>
+<p>Please know it is PLOS ONE policy for corresponding authors to declare, on behalf of all authors, all potential competing interests for the purposes of transparency. PLOS defines a competing interest as anything that interferes with, or could reasonably be perceived as interfering with, the full and objective presentation, peer review, editorial decision-making, or publication of research or non-research articles submitted to one of the journals. Competing interests can be financial or non-financial, professional, or personal. Competing interests can arise in relationship to an organization or another person. Please follow this link to our website for more details on competing interests: <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/competing-interests" xlink:type="simple">http://journals.plos.org/plosone/s/competing-interests</ext-link></p>
+<p>4. We note that Figure 1 in your submission contains map images which may be copyrighted.</p>
+<p>All PLOS content is published under the Creative Commons Attribution License (CC BY 4.0), which means that the manuscript, images, and Supporting Information files will be freely available online, and any third party is permitted to access, download, copy, distribute, and use these materials in any way, even commercially, with proper attribution. For these reasons, we cannot publish previously copyrighted maps or satellite images created using proprietary data, such as Google software (Google Maps, Street View, and Earth). For more information, see our copyright guidelines: <ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/licenses-and-copyright" xlink:type="simple">http://journals.plos.org/plosone/s/licenses-and-copyright</ext-link>.</p>
+<p>We require you to either (a) present written permission from the copyright holder to publish these figures specifically under the CC BY 4.0 license, or (b) remove the figures from your submission:</p>
+<p>a.    You may seek permission from the original copyright holder of Figure(s) [#] to publish the content specifically under the CC BY 4.0 license.</p>
+<p>We recommend that you contact the original copyright holder with the Content Permission Form (<ext-link ext-link-type="uri" xlink:href="http://journals.plos.org/plosone/s/file?id=7c09/content-permission-form.pdf" xlink:type="simple">http://journals.plos.org/plosone/s/file?id=7c09/content-permission-form.pdf</ext-link>) and the following text:</p>
+<p>“I request permission for the open-access journal PLOS ONE to publish XXX under the Creative Commons Attribution License (CCAL) CC BY 4.0 (<ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">http://creativecommons.org/licenses/by/4.0/</ext-link>). Please be aware that this license allows unrestricted use and distribution, even commercially, by third parties. Please reply and provide explicit written permission to publish XXX under a CC BY license and complete the attached form.”</p>
+<p>Please upload the completed Content Permission Form or other proof of granted permissions as an "Other" file with your submission.</p>
+<p>In the figure caption of the copyrighted figure, please include the following text: “Reprinted from [ref] under a CC BY license, with permission from [name of publisher], original copyright [original copyright year].”</p>
+<p>b.    If you are unable to obtain permission from the original copyright holder to publish these figures under the CC BY 4.0 license or if the copyright holder’s requirements are incompatible with the CC BY 4.0 license, please either i) remove the figure or ii) supply a replacement figure that complies with the CC BY 4.0 license. Please check copyright information on all replacement figures and update the figure caption with source information. If applicable, please specify in the figure caption text when a figure is similar but not identical to the original image and is therefore for illustrative purposes only.</p>
+<p>The following resources for replacing copyrighted map figures may be helpful:</p>
+<p>USGS National Map Viewer (public domain): <ext-link ext-link-type="uri" xlink:href="http://viewer.nationalmap.gov/viewer/" xlink:type="simple">http://viewer.nationalmap.gov/viewer/</ext-link></p>
+<p>The Gateway to Astronaut Photography of Earth (public domain): <ext-link ext-link-type="uri" xlink:href="http://eol.jsc.nasa.gov/sseop/clickmap/" xlink:type="simple">http://eol.jsc.nasa.gov/sseop/clickmap/</ext-link></p>
+<p>Maps at the CIA (public domain): <ext-link ext-link-type="uri" xlink:href="https://www.cia.gov/library/publications/the-world-factbook/index.html" xlink:type="simple">https://www.cia.gov/library/publications/the-world-factbook/index.html</ext-link> and <ext-link ext-link-type="uri" xlink:href="https://www.cia.gov/library/publications/cia-maps-publications/index.html" xlink:type="simple">https://www.cia.gov/library/publications/cia-maps-publications/index.html</ext-link></p>
+<p>NASA Earth Observatory (public domain): <ext-link ext-link-type="uri" xlink:href="http://earthobservatory.nasa.gov/" xlink:type="simple">http://earthobservatory.nasa.gov/</ext-link></p>
+<p>Landsat: <ext-link ext-link-type="uri" xlink:href="http://landsat.visibleearth.nasa.gov/" xlink:type="simple">http://landsat.visibleearth.nasa.gov/</ext-link></p>
+<p>USGS EROS (Earth Resources Observatory and Science (EROS) Center) (public domain): <ext-link ext-link-type="uri" xlink:href="http://eros.usgs.gov/#" xlink:type="simple">http://eros.usgs.gov/#</ext-link></p>
+<p>Natural Earth (public domain): <ext-link ext-link-type="uri" xlink:href="http://www.naturalearthdata.com/" xlink:type="simple">http://www.naturalearthdata.com/</ext-link></p>
+<p>[Note: HTML markup is below. Please do not edit.]</p>
+<p>Reviewers' comments:</p>
+<p>Reviewer's Responses to Questions</p>
+<p><!-- <font color="black"> --><bold>Comments to the Author</bold></p>
+<p>1. Is the manuscript technically sound, and do the data support the conclusions?</p>
+<p>The manuscript must describe a technically sound piece of scientific research with data that supports the conclusions. Experiments must have been conducted rigorously, with appropriate controls, replication, and sample sizes. The conclusions must be drawn appropriately based on the data presented. <!-- </font> --></p>
+<p>Reviewer #1: Partly</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->2. Has the statistical analysis been performed appropriately and rigorously? <!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->3. Have the authors made all data underlying the findings in their manuscript fully available?</p>
+<p>The <ext-link ext-link-type="uri" xlink:href="http://www.plosone.org/static/policies.action#sharing" xlink:type="simple">PLOS Data policy</ext-link> requires authors to make all data underlying the findings described in their manuscript fully available without restriction, with rare exception (please refer to the Data Availability Statement in the manuscript PDF file). The data should be provided as part of the manuscript or its supporting information, or deposited to a public repository. For example, in addition to summary statistics, the data points behind means, medians and variance measures should be available. If there are restrictions on publicly sharing data—e.g. participant privacy or use of data from a third party—those must be specified.<!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->4. Is the manuscript presented in an intelligible fashion and written in standard English?</p>
+<p>PLOS ONE does not copyedit accepted manuscripts, so the language in submitted articles must be clear, correct, and unambiguous. Any typographical or grammatical errors should be corrected at revision, so please note any specific errors here.<!-- </font> --></p>
+<p>Reviewer #1: Yes</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->5. Review Comments to the Author</p>
+<p>Please use the space provided to explain your answers to the questions above. You may also include additional comments for the author, including concerns about dual publication, research ethics, or publication ethics. (Please upload your review as an attachment if it exceeds 20,000 characters)<!-- </font> --></p>
+<p>Reviewer #1: In lines 305-307, the authors state that the sample size is small and results should be carefully interpreted. It would be misleading to the reader to indicate any relationship or conclusions at this stage until further investigation/research is done to explore such implications from this data.</p>
+<p>Line 25-26, “The scarcity of data, in particular for new cultivars, constrains to group cultivars into maturity groups.” Awkward sentence – consider revision.</p>
+<p>Line 51 “In particular, foliar gene expression….” Incomplete sentence- revise grammar.</p>
+<p>Line 109, Can the maturity classes be further described by their range of days from planting to maturity?</p>
+<p>Line 113-114, If I understand the protocol correctly, this leaf sampling was taken at different times throughout the growing season due to the differences in maturity of the potato cultivars?</p>
+<p>Line 115-116, “ground to less than 1mm” what does that mean exactly? The plant material was ground to less than 1mm particle diameter? Just curious.</p>
+<p>Line 265-266, “…information additional to maturity grouping is needed to assess nutrient requirements of potato cultivars.” Can you provide some additional considerations and why? Are they practical?</p>
+<p>Line 278-280, The paragraph starts with describing the variation in cultivars and foliar nutrient profiles and would help if there’s more of a transition in explaining to the reader how this variation could be explained through the clustering process. Sentence 278-280 is a stark transition in thought. Consider the additional of another sentence to guide the reader.</p>
+<p>Line 290, could the different methodology of quantifying P (colorimetry/ICP) have contributed to the insignificance of its content in predicting tuber yield classes?</p>
+<p>Lines 305-307, Expand on why the predictive accuracy for some cultivars were very high while others were not. Would these potential factors need to be considered in future yield prediction models?</p>
+<p>Lines 367-369, could the perturbation vector of leaf compositional space assist with correcting for in-season nutrient imbalances (per cultivar) to improve yield potential?</p>
+<p>Conclusion section –</p>
+<p>This section needs further expansion and discussion. What are the implications of the study on potato fertility and management? What about future directions and next steps? Does this research provide a positive direction in precision potato production in Canada? Does this mean that cultivar-specific nutrition recommendations may need revision or can be more precise in the future? What are the economic implications of this research for the potato industry? Are there any?</p>
+<p>Why use potato? Has there been significant background research already conducted in this species or has there been cultivar-specific fertility variability that has led to the investigations with potato? Has there been economic impact of varied fertility regimes on potato cultivars that more precise fertility recommendations based on this model could address?</p>
+<p>Could the dataset have been more robust if collected from other geographical sites?</p>
+<p>Would it be possible to do some similar analyses with select potato cultivars grown in very controlled conditions and compare these results also to the analyses here?</p>
+<p>**********</p>
+<p><!-- <font color="black"> -->6. PLOS authors have the option to publish the peer review history of their article (<ext-link ext-link-type="uri" xlink:href="https://journals.plos.org/plosone/s/editorial-and-peer-review-process#loc-peer-review-history" xlink:type="simple">what does this mean?</ext-link>). If published, this will include your full peer review and any attached files.</p>
+<p>If you choose “no”, your identity will remain anonymous but your review may still be made public.</p>
+<p><bold>Do you want your identity to be public for this peer review?</bold> For information about this choice, including consent withdrawal, please see our <ext-link ext-link-type="uri" xlink:href="https://www.plos.org/privacy-policy" xlink:type="simple">Privacy Policy</ext-link>.<!-- </font> --></p>
+<p>Reviewer #1: No</p>
+<p>[NOTE: If reviewer comments were submitted as an attachment file, they will be attached to this email and accessible via the submission site. Please log into your account, locate the manuscript record, and check for the action link "View Attachments". If this link does not appear, there are no attachment files to be viewed.]</p>
+<p>While revising your submission, please upload your figure files to the Preflight Analysis and Conversion Engine (PACE) digital diagnostic tool, <ext-link ext-link-type="uri" xlink:href="https://pacev2.apexcovantage.com/" xlink:type="simple">https://pacev2.apexcovantage.com/</ext-link>. PACE helps ensure that figures meet PLOS requirements. To use PACE, you must first register as a user. Registration is free. Then, login and navigate to the UPLOAD tab, where you will find detailed instructions on how to use the tool. If you encounter any issues or have any questions when using PACE, please email us at <email xlink:type="simple">figures@plos.org</email>. Please note that Supporting Information files do not need this step.</p>
+</body>
+</sub-article>
+<sub-article article-type="author-comment" id="pone.0230458.r002">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0230458.r002</article-id>
+<title-group>
+<article-title>Author response to Decision Letter 0</article-title>
+</title-group>
+<related-object document-id="10.1371/journal.pone.0230458" document-id-type="doi" document-type="peer-reviewed-article" id="rel-obj002" link-type="rebutted-decision-letter" object-id="10.1371/journal.pone.0230458.r001" object-id-type="doi" object-type="decision-letter"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>1</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="author-response-date">11 Feb 2020</named-content>
+</p>
+<p>The reviewers' comments were thoroughly reviewed in our file Response to Reviewers.docx.</p>
+<supplementary-material id="pone.0230458.s004" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pone.0230458.s004" xlink:type="simple">
+<label>Attachment</label>
+<caption>
+<p>Submitted filename: <named-content content-type="submitted-filename">Response to Reviewers.docx</named-content></p>
+</caption>
+</supplementary-material>
+</body>
+</sub-article>
+<sub-article article-type="editor-report" id="pone.0230458.r003" specific-use="decision-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0230458.r003</article-id>
+<title-group>
+<article-title>Decision Letter 1</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Esker</surname>
+<given-names>Paul</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2020</copyright-year>
+<copyright-holder>Paul Esker</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0230458" document-id-type="doi" document-type="article" id="rel-obj003" link-type="peer-reviewed-article"/>
+<custom-meta-group>
+<custom-meta>
+<meta-name>Submission Version</meta-name>
+<meta-value>1</meta-value>
+</custom-meta>
+</custom-meta-group>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">2 Mar 2020</named-content>
+</p>
+<p>Cultivar-specific nutritional status of potato (<italic>Solanum</italic> <italic>tuberosum</italic> L.) crops</p>
+<p>PONE-D-19-27444R1</p>
+<p>Dear Dr. Parent,</p>
+<p>We are pleased to inform you that your manuscript has been judged scientifically suitable for publication and will be formally accepted for publication once it complies with all outstanding technical requirements.</p>
+<p>Within one week, you will receive an e-mail containing information on the amendments required prior to publication. When all required modifications have been addressed, you will receive a formal acceptance letter and your manuscript will proceed to our production department and be scheduled for publication.</p>
+<p>Shortly after the formal acceptance letter is sent, an invoice for payment will follow. To ensure an efficient production and billing process, please log into Editorial Manager at <ext-link ext-link-type="uri" xlink:href="https://www.editorialmanager.com/pone/" xlink:type="simple">https://www.editorialmanager.com/pone/</ext-link>, click the "Update My Information" link at the top of the page, and update your user information. If you have any billing related questions, please contact our Author Billing department directly at <email xlink:type="simple">authorbilling@plos.org</email>.</p>
+<p>If your institution or institutions have a press office, please notify them about your upcoming paper to enable them to help maximize its impact. If they will be preparing press materials for this manuscript, you must inform our press team as soon as possible and no later than 48 hours after receiving the formal acceptance. Your manuscript will remain under strict press embargo until 2 pm Eastern Time on the date of publication. For more information, please contact <email xlink:type="simple">onepress@plos.org</email>.</p>
+<p>With kind regards,</p>
+<p>Paul Esker</p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+<p>Additional Editor Comments (optional):</p>
+<p>Thank you for taking the time and energy to consider the reviewer comments. The manuscript reads very well and I am satisfied that it can be moved along for publication.</p>
+<p>Reviewers' comments:</p>
+<p>None required.</p>
+</body>
+</sub-article>
+<sub-article article-type="editor-report" id="pone.0230458.r004" specific-use="acceptance-letter">
+<front-stub>
+<article-id pub-id-type="doi">10.1371/journal.pone.0230458.r004</article-id>
+<title-group>
+<article-title>Acceptance letter</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name name-style="western">
+<surname>Esker</surname>
+<given-names>Paul</given-names>
+</name>
+<role>Academic Editor</role>
+</contrib>
+</contrib-group>
+<permissions>
+<copyright-year>2020</copyright-year>
+<copyright-holder>Paul Esker</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p>
+</license>
+</permissions>
+<related-object document-id="10.1371/journal.pone.0230458" document-id-type="doi" document-type="article" id="rel-obj004" link-type="peer-reviewed-article"/>
+</front-stub>
+<body>
+<p>
+<named-content content-type="letter-date">3 Mar 2020</named-content>
+</p>
+<p>PONE-D-19-27444R1 </p>
+<p>Cultivar-specific nutritional status of potato (Solanum tuberosum L.) crops </p>
+<p>Dear Dr. Parent:</p>
+<p>I am pleased to inform you that your manuscript has been deemed suitable for publication in PLOS ONE. Congratulations! Your manuscript is now with our production department. </p>
+<p>If your institution or institutions have a press office, please notify them about your upcoming paper at this point, to enable them to help maximize its impact. If they will be preparing press materials for this manuscript, please inform our press team within the next 48 hours. Your manuscript will remain under strict press embargo until 2 pm Eastern Time on the date of publication. For more information please contact <email xlink:type="simple">onepress@plos.org</email>.</p>
+<p>For any other questions or concerns, please email <email xlink:type="simple">plosone@plos.org</email>. </p>
+<p>Thank you for submitting your work to PLOS ONE.</p>
+<p>With kind regards,</p>
+<p>PLOS ONE Editorial Office Staff</p>
+<p>on behalf of</p>
+<p>Dr. Paul Esker  </p>
+<p>Academic Editor</p>
+<p>PLOS ONE</p>
+</body>
+</sub-article>
+</article>

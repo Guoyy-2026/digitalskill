@@ -1,0 +1,594 @@
+{
+  "paper": {
+    "title": "Cultivar-specific nutritional status of potato (Solanum tuberosum L.) crops",
+    "authors": ["Zonlehoua Coulibali", "Athyna N. Cambouris", "Serge-Etienne Parent"],
+    "journal": "PLOS ONE",
+    "year": 2020,
+    "doi": "10.1371/journal.pone.0230458",
+    "article_url": "https://doi.org/10.1371/journal.pone.0230458",
+    "code_repository": "https://github.com/rgoals/2019_Potatocrop-nutritional-status",
+    "code_commit": "f1199ecb127896dfd1688ca74e27f6213c60167c"
+  },
+  "dataset": {
+    "raw_rows": 12991,
+    "raw_columns": 26,
+    "imputed_rows": 8131,
+    "analytical_rows": 3382,
+    "analytical_trials": 201,
+    "analytical_cultivars": 47,
+    "years": "1970-2017",
+    "high_yielders_pre_outlier": 1334,
+    "outliers_removed": 144,
+    "high_yielders_post_outlier": 1190,
+    "mean_high_yield": 40.4855114856,
+    "mean_low_yield": 25.7752024691
+  },
+  "preprocessing": {
+    "missing_audit": [
+      {
+        "missing_components": "0",
+        "row_count": 7885
+      },
+      {
+        "missing_components": "1",
+        "row_count": 137
+      },
+      {
+        "missing_components": "2",
+        "row_count": 109
+      },
+      {
+        "missing_components": "3",
+        "row_count": 0
+      },
+      {
+        "missing_components": "4",
+        "row_count": 244
+      },
+      {
+        "missing_components": "5",
+        "row_count": 4616
+      }
+    ],
+    "imputation_max_abs_difference": 0,
+    "clr_max_abs_difference": 0,
+    "vegan_rclr_vs_published_clr_max_abs_difference": 1.7763568394e-15,
+    "high_yield_medians_max_abs_difference": 0,
+    "true_negative_means_max_abs_difference": 0
+  },
+  "dbscan": {
+    "eps": 0.3,
+    "min_pts": 5,
+    "non_noise_clusters": 1,
+    "noise_cultivars": 14,
+    "cluster_counts": [
+      {
+        "cluster": "0",
+        "cultivar_count": 14
+      },
+      {
+        "cluster": "1",
+        "cultivar_count": 33
+      }
+    ]
+  },
+  "pca": {
+    "variance": [
+      {
+        "axis": "PC1",
+        "eigenvalue": 0.10558897044,
+        "proportion": 0.39336739189,
+        "cumulative": 0.39336739189
+      },
+      {
+        "axis": "PC2",
+        "eigenvalue": 0.085176922884,
+        "proportion": 0.31732314337,
+        "cumulative": 0.71069053526
+      },
+      {
+        "axis": "PC3",
+        "eigenvalue": 0.04205994539,
+        "proportion": 0.15669260674,
+        "cumulative": 0.86738314201
+      },
+      {
+        "axis": "PC4",
+        "eigenvalue": 0.024015960493,
+        "proportion": 0.08947047882,
+        "cumulative": 0.95685362083
+      },
+      {
+        "axis": "PC5",
+        "eigenvalue": 0.011581493151,
+        "proportion": 0.043146379173,
+        "cumulative": 1
+      }
+    ],
+    "loadings": [
+      {
+        "PC1": 0.23897936655,
+        "PC2": 0.58170928118,
+        "component": "clr_N"
+      },
+      {
+        "PC1": -0.11978514557,
+        "PC2": 1.6719577533,
+        "component": "clr_P"
+      },
+      {
+        "PC1": 1.5799831728,
+        "PC2": -0.67540711485,
+        "component": "clr_K"
+      },
+      {
+        "PC1": -0.03047984419,
+        "PC2": -1.3390970476,
+        "component": "clr_Ca"
+      },
+      {
+        "PC1": -2.0725864281,
+        "PC2": -0.47816782796,
+        "component": "clr_Mg"
+      },
+      {
+        "PC1": 0.40388887854,
+        "PC2": 0.23900495596,
+        "component": "clr_Fv"
+      }
+    ],
+    "sites_n": 1190
+  },
+  "skill_extension": {
+    "distance": "robust.aitchison",
+    "distance_max_abs_difference": 0.029362692041,
+    "unit": "post-outlier cultivar centroid",
+    "units_n": 47,
+    "permutations": 999,
+    "seed": 20261214,
+    "strata": "none: cultivar centroid is the independent unit; avoids trial-level pseudoreplication",
+    "permanova": [
+      {
+        "Df": 4,
+        "SumOfSqs": 0.91668620151,
+        "R2": 0.098862844804,
+        "F": 1.1519443677,
+        "p_value": 0.313,
+        "term": "Maturity5"
+      },
+      {
+        "Df": 42,
+        "SumOfSqs": 8.3556162831,
+        "R2": 0.9011371552,
+        "F": null,
+        "p_value": null,
+        "term": "Residual"
+      },
+      {
+        "Df": 46,
+        "SumOfSqs": 9.2723024846,
+        "R2": 1,
+        "F": null,
+        "p_value": null,
+        "term": "Total"
+      }
+    ],
+    "dispersion": [
+      {
+        "Df": 4,
+        "Sum Sq": 0.043458217704,
+        "Mean Sq": 0.010864554426,
+        "F": 0.33418551932,
+        "N.Perm": 999,
+        "p_value": 0.867,
+        "term": "Groups"
+      },
+      {
+        "Df": 42,
+        "Sum Sq": 1.3654430234,
+        "Mean Sq": 0.032510548177,
+        "F": null,
+        "N.Perm": null,
+        "p_value": null,
+        "term": "Residuals"
+      }
+    ],
+    "dispersion_sites": [
+      {
+        "sample_id": "AC Belmont",
+        "Maturity5": "early",
+        "distance_to_median": 0.21840074469
+      },
+      {
+        "sample_id": "AC Chaleur",
+        "Maturity5": "early",
+        "distance_to_median": 0.17118293928
+      },
+      {
+        "sample_id": "Bijou Rouge",
+        "Maturity5": "early",
+        "distance_to_median": 0.38527949068
+      },
+      {
+        "sample_id": "Carolina",
+        "Maturity5": "early",
+        "distance_to_median": 0.58334903865
+      },
+      {
+        "sample_id": "Russet Norkota",
+        "Maturity5": "early",
+        "distance_to_median": 0.3415277782
+      },
+      {
+        "sample_id": "Andover",
+        "Maturity5": "early mid-season",
+        "distance_to_median": 0.45977160973
+      },
+      {
+        "sample_id": "Norland",
+        "Maturity5": "early mid-season",
+        "distance_to_median": 0.80032105869
+      },
+      {
+        "sample_id": "Peribonka",
+        "Maturity5": "early mid-season",
+        "distance_to_median": 0.29383249772
+      },
+      {
+        "sample_id": "Superior",
+        "Maturity5": "early mid-season",
+        "distance_to_median": 0.046061299431
+      },
+      {
+        "sample_id": "Vivaldi",
+        "Maturity5": "early mid-season",
+        "distance_to_median": 0.6643961024
+      },
+      {
+        "sample_id": "Argos",
+        "Maturity5": "late",
+        "distance_to_median": 0.42850569513
+      },
+      {
+        "sample_id": "Lamoka",
+        "Maturity5": "late",
+        "distance_to_median": 0.46049226412
+      },
+      {
+        "sample_id": "Mystere",
+        "Maturity5": "late",
+        "distance_to_median": 0.26558407585
+      },
+      {
+        "sample_id": "Pommerelle",
+        "Maturity5": "late",
+        "distance_to_median": 0.42800453375
+      },
+      {
+        "sample_id": "Red Maria",
+        "Maturity5": "late",
+        "distance_to_median": 0.50273516992
+      },
+      {
+        "sample_id": "Russet Burbank",
+        "Maturity5": "late",
+        "distance_to_median": 0.26286094874
+      },
+      {
+        "sample_id": "Snowden",
+        "Maturity5": "late",
+        "distance_to_median": 0.41197576691
+      },
+      {
+        "sample_id": "Waneta",
+        "Maturity5": "late",
+        "distance_to_median": 0.3248689378
+      },
+      {
+        "sample_id": "Amandine",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.55792241592
+      },
+      {
+        "sample_id": "Ambra",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.46141756525
+      },
+      {
+        "sample_id": "Aquilon",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.26870334496
+      },
+      {
+        "sample_id": "Atlantic",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.43428690639
+      },
+      {
+        "sample_id": "Chieftain",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.15871064852
+      },
+      {
+        "sample_id": "Coastal Russet",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.22570312429
+      },
+      {
+        "sample_id": "Dark Red Chieftain",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.49949977865
+      },
+      {
+        "sample_id": "Estima",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.22517463569
+      },
+      {
+        "sample_id": "FL 1533",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.58555248539
+      },
+      {
+        "sample_id": "Frontier Russet",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.80766499102
+      },
+      {
+        "sample_id": "Goldrush",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.23847888849
+      },
+      {
+        "sample_id": "Harmony",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.3271015127
+      },
+      {
+        "sample_id": "Kanona",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.3434589794
+      },
+      {
+        "sample_id": "Kennebec",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.40391900373
+      },
+      {
+        "sample_id": "Krantz",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.4952421957
+      },
+      {
+        "sample_id": "Lanorma",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.58486474918
+      },
+      {
+        "sample_id": "Nordonna",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.23672631054
+      },
+      {
+        "sample_id": "Pike",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.48460458339
+      },
+      {
+        "sample_id": "Prospect",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.23175121382
+      },
+      {
+        "sample_id": "Reba",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.17671754122
+      },
+      {
+        "sample_id": "Red Cloud",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.57677082924
+      },
+      {
+        "sample_id": "Roko",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.56929495885
+      },
+      {
+        "sample_id": "Shepody",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.19966229361
+      },
+      {
+        "sample_id": "Viking",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.48286885586
+      },
+      {
+        "sample_id": "Yukon Gold",
+        "Maturity5": "mid-season",
+        "distance_to_median": 0.31874275828
+      },
+      {
+        "sample_id": "FL 1207",
+        "Maturity5": "mid-season late",
+        "distance_to_median": 0.018980821614
+      },
+      {
+        "sample_id": "Keuka Gold",
+        "Maturity5": "mid-season late",
+        "distance_to_median": 0.43448953215
+      },
+      {
+        "sample_id": "Sifra",
+        "Maturity5": "mid-season late",
+        "distance_to_median": 0.57647875369
+      },
+      {
+        "sample_id": "W 1386",
+        "Maturity5": "mid-season late",
+        "distance_to_median": 0.32816535587
+      }
+    ]
+  },
+  "perturbation": {
+    "true_negatives": 778,
+    "cultivar": "Superior",
+    "aitchison_distance": 1.3458148489,
+    "components": [
+      {
+        "vector": "observed",
+        "N": 0.12828045685,
+        "P": 0.0078816021127,
+        "K": 0.047,
+        "Ca": 0.0786,
+        "Mg": 0.0052,
+        "Fv": 0.73303794103,
+        "_row": "observed_composition"
+      },
+      {
+        "vector": "reference",
+        "N": 0.04885,
+        "P": 0.0035,
+        "K": 0.0448,
+        "Ca": 0.0192,
+        "Mg": 0.0037,
+        "Fv": 0.87995,
+        "_row": "reference_composition"
+      },
+      {
+        "vector": "perturbation",
+        "N": 0.096791397621,
+        "P": 0.11287200211,
+        "K": 0.2422773679,
+        "Ca": 0.062088529397,
+        "Mg": 0.18085522956,
+        "Fv": 0.30511547341,
+        "_row": "perturbation_vector"
+      }
+    ],
+    "published_precision_match": false
+  },
+  "checks": [
+    {
+      "item": "analytical_observations",
+      "published": "3382",
+      "reproduced": "3382",
+      "status": "matched",
+      "note": "Filtered to 10% flowering, complete ionome, trial 2 excluded"
+    },
+    {
+      "item": "analytical_trials",
+      "published": "151 in article text; 201 in public dfml output",
+      "reproduced": "201",
+      "status": "source_version_difference",
+      "note": "Article reports 151 trials; current public author dfml has 201 trial IDs"
+    },
+    {
+      "item": "analytical_cultivars",
+      "published": "47",
+      "reproduced": "47",
+      "status": "matched",
+      "note": "Cultivar labels after published maturity corrections"
+    },
+    {
+      "item": "high_yielders_before_outlier",
+      "published": "1334",
+      "reproduced": "1334",
+      "status": "matched",
+      "note": "65th percentile yield cut-off within cultivar"
+    },
+    {
+      "item": "multivariate_outliers",
+      "published": "144",
+      "reproduced": "144",
+      "status": "matched",
+      "note": "sign1 multivariate outlier rule, cultivars with n >= 20"
+    },
+    {
+      "item": "high_yielders_after_outlier",
+      "published": "1190",
+      "reproduced": "1190",
+      "status": "matched",
+      "note": "Used for DBSCAN and PCA"
+    },
+    {
+      "item": "high_yield_mean",
+      "published": "40.5",
+      "reproduced": "40.5",
+      "status": "matched",
+      "note": "Mg ha-1, reported to one decimal"
+    },
+    {
+      "item": "low_yield_mean",
+      "published": "24.8 in article text; 25.8 in public code/data",
+      "reproduced": "25.8",
+      "status": "source_version_difference",
+      "note": "Article reports 24.8; current public code/data yields 25.8"
+    },
+    {
+      "item": "dbscan_dense_groups",
+      "published": "single cluster / no group partition",
+      "reproduced": "non-noise clusters=1",
+      "status": "matched",
+      "note": "DBSCAN eps=0.3, minPts=5"
+    },
+    {
+      "item": "imputation_max_abs_difference",
+      "published": "author output reference",
+      "reproduced": "0e+00",
+      "status": "matched",
+      "note": "Aitchison KNN, k=6, seed=628125"
+    },
+    {
+      "item": "clr_max_abs_difference",
+      "published": "author output reference",
+      "reproduced": "0e+00",
+      "status": "matched",
+      "note": "Six-part CLR including filling value Fv"
+    },
+    {
+      "item": "vegan_rclr_vs_published_clr",
+      "published": "same coordinates",
+      "reproduced": "1.776357e-15",
+      "status": "equivalent",
+      "note": "vegan decostand(method='rclr') on strictly positive components"
+    },
+    {
+      "item": "high_yield_median_clr_max_abs_difference",
+      "published": "S2/author median table",
+      "reproduced": "0e+00",
+      "status": "matched",
+      "note": "Publisher/base-code cultivar median comparison"
+    },
+    {
+      "item": "true_negative_reference_means_max_abs_difference",
+      "published": "S3/author mean table",
+      "reproduced": "0e+00",
+      "status": "matched",
+      "note": "Author-released prediction output; S3 table audit"
+    },
+    {
+      "item": "true_negative_specimens",
+      "published": "783 in article; 778 in public model output",
+      "reproduced": "778",
+      "status": "source_version_difference",
+      "note": "Article reports 783; current public kNN output has 778"
+    },
+    {
+      "item": "perturbation_aitchison_distance",
+      "published": "1.135 in article; public model output is version-dependent",
+      "reproduced": "1.346",
+      "status": "source_version_difference",
+      "note": "Model-dependent example: article 1.135; current public kNN output 1.346"
+    },
+    {
+      "item": "perturbation_components_rounding_match",
+      "published": "article values rounded to four decimals",
+      "reproduced": "no",
+      "status": "source_version_difference",
+      "note": "Current public predictions no longer reproduce exact article example"
+    }
+  ],
+  "figures": ["results/figures/pca_ionome.png", "results/figures/cultivar_clr_centroids.png", "results/figures/perturbation_example.png", "results/figures/maturity_dispersion.png"]
+}

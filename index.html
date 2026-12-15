@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="使用 soil-tree-nutrient-analysis Skill 复现 PLOS ONE 马铃薯叶片离子组研究：真实数据、R 代码、定量结果、交互式可视化与 GitHub Pages 报告。"
+    />
+    <meta name="theme-color" content="#12243a" />
+    <title>真实文献复现｜马铃薯叶片离子组与养分分析 Skill</title>
+    <link rel="stylesheet" href="assets/case-study/site.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">DS</span>
+        <span>digitalskill 真实文献复现</span>
+      </a>
+      <nav class="topnav" aria-label="页面导航">
+        <a href="#paper">论文</a>
+        <a href="#pipeline">数据预处理</a>
+        <a href="#reproduction">复现核对</a>
+        <a href="#pca">交互 PCA</a>
+        <a href="#cultivars">品种离子组</a>
+        <a href="#skill">Skill 扩展</a>
+        <a href="#artifacts">代码与数据</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">◐</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="badges">
+          <span class="badge">REAL PUBLISHED DATA</span>
+          <span class="badge">PLOS ONE · 2020</span>
+          <span class="badge">SELF-BUILT AGENT SKILL</span>
+        </div>
+        <h1>用真实数据检验<br />一个养分分析 Skill</h1>
+        <p class="hero-lead">
+          复现 Coulibali、Cambouris 与 Parent 的经典马铃薯叶片离子组研究：从 12,991 条原始记录出发，
+          重做 Aitchison-KNN 插补、CLR 转换、产量分层、离群点审计、DBSCAN、PCA，并用自建
+          <code>soil-tree-nutrient-analysis</code> Skill 增加成熟期 PERMANOVA 与离散度评估。
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pca">打开交互式 PCA</a>
+          <a class="button button-ghost" href="case-study/results/reproduction_summary.json">查看机器可读摘要</a>
+        </div>
+        <div class="hero-stats" id="hero-stats" aria-label="核心数据指标">
+          <div class="hero-stat"><strong>12,991</strong><span>原始观测</span></div>
+          <div class="hero-stat"><strong>3,382</strong><span>分析样本</span></div>
+          <div class="hero-stat"><strong>47</strong><span>马铃薯品种</span></div>
+          <div class="hero-stat"><strong>1,190</strong><span>PCA 高产样本</span></div>
+          <div class="hero-stat"><strong>999</strong><span>分层置换次数</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="paper">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">01 · RESEARCH PAPER</div>
+            <h2>选择真实论文与开放数据</h2>
+          </div>
+          <p>选择标准：研究对象与养分组成 Skill 对齐、原始样本级数据可公开下载、方法与结果清楚、作者提供可核验代码。</p>
+        </div>
+
+        <div class="paper-grid">
+          <article class="card paper-card">
+            <span class="eyebrow">PRIMARY STUDY</span>
+            <h3>Cultivar-specific nutritional status of potato (<em>Solanum tuberosum</em> L.) crops</h3>
+            <p class="paper-citation">
+              Zonlehoua Coulibali, Athyna N. Cambouris &amp; Serge-Étienne Parent<br />
+              PLOS ONE 15(3): e0230458 · 2020 · DOI 10.1371/journal.pone.0230458
+            </p>
+            <p>
+              研究使用 1970—2017 年魁北克马铃薯调查与肥料试验，分析 5 种主要叶片养分及其填充值构成的
+              六部分组成数据，评估品种分组、高产与低产分类以及养分扰动。
+            </p>
+            <div class="paper-links">
+              <a class="text-link" href="https://doi.org/10.1371/journal.pone.0230458" target="_blank" rel="noreferrer">阅读论文 ↗</a>
+              <a class="text-link" href="https://github.com/rgoals/2019_Potatocrop-nutritional-status" target="_blank" rel="noreferrer">作者代码仓库 ↗</a>
+              <a class="text-link" href="case-study/data/pone.0230458.s001.csv" target="_blank">下载原始 CSV</a>
+              <a class="text-link" href="case-study/source/pone.0230458.pdf" target="_blank">论文 PDF</a>
+            </div>
+          </article>
+
+          <div class="paper-note card">
+            <div class="note-row">
+              <span class="note-icon">01</span>
+              <div><strong>真正的原始样本级数据</strong><span>PLOS 支持文件 S1 提供 12,991 × 26 的 CSV，而不是仅发表均值或图片。</span></div>
+            </div>
+            <div class="note-row">
+              <span class="note-icon">02</span>
+              <div><strong>方法与 Skill 高度一致</strong><span>原文明确使用 CLR、Aitchison 距离、组成扰动与多元统计。</span></div>
+            </div>
+            <div class="note-row">
+              <span class="note-icon">03</span>
+              <div><strong>可验证、可审计</strong><span>作者以 MIT 许可公开 R 代码、插补结果、训练输出与绘图代码，可逐项对照。</span></div>
+            </div>
+            <div class="note-row">
+              <span class="note-icon">04</span>
+              <div><strong>范围诚实</strong><span>本研究只涉及叶片离子组，没有土壤或环境矩阵，因此不虚构 <code>varpart</code>/<code>envfit</code>。</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pipeline">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 · DATA PREPROCESSING</div>
+            <h2>从原始表到可分析组成矩阵</h2>
+          </div>
+          <p>原始数据并不直接进入 PCA。缺失值、填充值、零值、产量分层和离群点均按原文规则处理并留下证据。</p>
+        </div>
+
+        <div class="pipeline">
+          <article class="pipeline-step"><b>STEP 01</b><strong>完整性审计</strong><span>统计 N/P/K/Ca/Mg 缺失与前处理筛选</span></article>
+          <article class="pipeline-step"><b>STEP 02</b><strong>Aitchison-KNN</strong><span>k=6，seed=628125，保留 ≤3 缺失记录</span></article>
+          <article class="pipeline-step"><b>STEP 03</b><strong>构造填充值 Fv</strong><span>Fv = 100 − 五种元素之和</span></article>
+          <article class="pipeline-step"><b>STEP 04</b><strong>CLR / RCLR</strong><span>六部分组成移至对数比空间</span></article>
+          <article class="pipeline-step"><b>STEP 05</b><strong>品种内产量分层</strong><span>按品种取 65% 分位数划分 HY / LY</span></article>
+          <article class="pipeline-step"><b>STEP 06</b><strong>离群点审计</strong><span>n≥20 品种用 sign1，qcrit=0.975</span></article>
+        </div>
+
+        <div class="two-column">
+          <article class="card">
+            <span class="eyebrow">MISSINGNESS AUDIT</span>
+            <h3>缺失组分分布</h3>
+            <p>五元素中缺失 0—3 项的记录进入插补；缺失 4—5 项的记录不参与后续分析。</p>
+            <div class="chart-list" id="missing-chart"></div>
+          </article>
+          <article class="card">
+            <span class="eyebrow">ANALYTICAL BOUNDARY</span>
+            <h3>分析集如何确定</h3>
+            <p>
+              后续复现限定为盛花初期 10%（<code>10% fleur</code>）、六部分离子组完整、排除试验编号 2 的记录。
+              最终得到 3,382 条记录、47 个品种；作者当前公开 <code>dfml.csv</code> 含 201 个试验编号，而论文正文写 151，
+              本报告把这一差异列为来源版本审计项。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="reproduction">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 · REPRODUCTION AUDIT</div>
+            <h2>逐项对照已发表结果</h2>
+          </div>
+          <p>“matched” 表示与作者公开基准或论文数值一致；“source_version_difference” 表示论文正文与当前公开代码/数据版本本身存在差异。</p>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>复现项目</th>
+                  <th>论文 / 作者公开基准</th>
+                  <th>本复现结果</th>
+                  <th>状态</th>
+                  <th>说明</th>
+                </tr>
+              </thead>
+              <tbody id="checks-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pca">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">04 · INTERACTIVE ORDINATION</div>
+            <h2>交互查看高产样本的 PCA 空间</h2>
+          </div>
+          <p>点击成熟期按钮筛选样本，将鼠标移到散点上查看品种、产量、成熟期和 PC1/PC2 坐标。</p>
+        </div>
+
+        <div class="explorer">
+          <article class="card chart-card">
+            <div class="chart-toolbar">
+              <div class="filter-buttons" id="maturity-filters"></div>
+              <span class="chart-meta" id="pca-count"></span>
+            </div>
+            <div class="interactive-chart" id="pca-chart">
+              <svg id="pca-svg" viewBox="0 0 900 580" role="img" aria-label="马铃薯叶片离子组 PCA 散点图"></svg>
+              <div class="chart-tooltip" id="pca-tooltip"></div>
+            </div>
+          </article>
+
+          <aside class="card">
+            <span class="eyebrow">VARIANCE EXPLAINED</span>
+            <h3>主成分解释率</h3>
+            <div id="pca-variance"></div>
+            <span class="eyebrow" style="display:block;margin-top:22px">CLR LOADINGS</span>
+            <h3>变量载荷</h3>
+            <div class="loadings-list" id="pca-loadings"></div>
+          </aside>
+        </div>
+
+        <figure class="figure-card">
+          <img src="case-study/results/figures/pca_ionome.png" alt="马铃薯叶片离子组 PCA 排序图和 CLR 载荷图" loading="lazy" />
+          <figcaption>
+            左：高产样本的 PCA 排序空间；右：N、P、K、Ca、Mg、Fv 在 PC1/PC2 上的 CLR 载荷。
+            PC1 主要区分 K 与 Mg，PC2 主要区分 P 与 Ca 的方向关系。
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="cultivars">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">05 · CULTIVAR IONOME EXPLORER</div>
+            <h2>47 个品种的 CLR 中位数</h2>
+          </div>
+          <p>搜索品种或点击列标题排序。表格来自剔除离群点后的高产样本品种中心。</p>
+        </div>
+        <div class="card">
+          <div class="search-row">
+            <input class="search-input" id="cultivar-search" type="search" placeholder="搜索 Cultivar 或 Maturity5…" aria-label="搜索品种" />
+            <span class="chart-meta" id="cultivar-count"></span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th><button class="sort-button" data-sort="Cultivar">Cultivar</button></th>
+                  <th><button class="sort-button" data-sort="Maturity5">Maturity</button></th>
+                  <th><button class="sort-button" data-sort="clr_N">clr_N</button></th>
+                  <th><button class="sort-button" data-sort="clr_P">clr_P</button></th>
+                  <th><button class="sort-button" data-sort="clr_K">clr_K</button></th>
+                  <th><button class="sort-button" data-sort="clr_Ca">clr_Ca</button></th>
+                  <th><button class="sort-button" data-sort="clr_Mg">clr_Mg</button></th>
+                  <th><button class="sort-button" data-sort="clr_Fv">clr_Fv</button></th>
+                  <th><button class="sort-button" data-sort="yield_cutoff">产量阈值</button></th>
+                </tr>
+              </thead>
+              <tbody id="cultivar-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skill">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">06 · SKILL EXTENSION</div>
+            <h2>用自建 Skill 增加成熟期检验</h2>
+          </div>
+          <p>原文没有报告 PERMANOVA。本案例按 Skill 规则，以 47 个高产期品种中心为独立单元，避免把试验内重复样本当作独立观测，并强制匹配组内离散度检查。</p>
+        </div>
+
+        <div class="metric-grid" id="skill-metrics">
+          <article class="metric-card"><small>PERMANOVA R²</small><strong>9.89%</strong><span>成熟期解释的品种中心 Aitchison 距离平方和比例</span></article>
+          <article class="metric-card"><small>PERMANOVA F</small><strong>1.15</strong><span>47 个品种中心，4 个组自由度，999 次置换</span></article>
+          <article class="metric-card"><small>PERMANOVA p</small><strong>0.313</strong><span>没有检出成熟期类别间的组成中心差异</span></article>
+          <article class="metric-card"><small>DISPERSION p</small><strong>0.867</strong><span>没有检出成熟期类别间离散度差异</span></article>
+        </div>
+
+        <div class="callout">
+          <strong>结果解读必须遵守 Skill 边界</strong>
+          在 47 个品种中心这一独立单元上，没有发现成熟期类别与叶片组成中心或组内离散度的显著差异。
+          这与原文“ cultivars were scattered without any particular dense region ” 的结论一致；阴性结果不等于证明无差异，
+          也仍不能推断元素缺乏、过量或施肥建议。
+        </div>
+
+        <figure class="figure-card">
+          <img src="case-study/results/figures/maturity_dispersion.png" alt="不同成熟期品种中心到组内中位点的稳健 Aitchison 距离箱线图" loading="lazy" />
+          <figcaption>
+            每个品种中心到其成熟期组中位点的稳健 Aitchison 距离。组间离散度未显著不同（<code>permutest(betadisper)</code>, p=0.867）。
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="version-audit">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">07 · SOURCE VERSION AUDIT</div>
+            <h2>哪些差异来自“版本漂移”</h2>
+          </div>
+          <p>复现不是强行让数字一致，而是区分代码错误、随机性和论文/公开仓库版本差异。</p>
+        </div>
+        <div class="callout">
+          <strong>已定位的来源版本差异</strong>
+          论文正文报告 151 个试验、低产均值 24.8、783 个 true negatives 与扰动距离 1.135；
+          作者当前公开 <code>dfml.csv</code>/<code>train_df.csv</code> 则对应 201 个试验编号、低产均值 25.8、778 个 true negatives 和扰动距离 1.346。
+          本次独立预处理、作者公开表核对与核心离子组分析保持一致，机器学习依赖的扰动示例被明确标记为版本敏感，不伪装为逐项通过。
+        </div>
+
+        <div class="two-column">
+          <figure class="figure-card">
+            <img src="case-study/results/figures/perturbation_example.png" alt="作者当前公开预测输出下最不平衡样本、最近参考与扰动向量" loading="lazy" />
+            <figcaption>
+              基于作者当前公开 kNN 预测输出重算的最不平衡样本、最近高产参考与扰动向量；对应距离 1.346，而非论文早期模型输出的 1.135。
+            </figcaption>
+          </figure>
+          <article class="card">
+            <span class="eyebrow">PERTURBATION OUTPUT</span>
+            <h3>当前公开输出下的六部分扰动</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>向量</th><th>N</th><th>P</th><th>K</th><th>Ca</th><th>Mg</th><th>Fv</th></tr>
+                </thead>
+                <tbody id="perturbation-body"></tbody>
+              </table>
+            </div>
+            <p class="paper-citation" style="margin-top:12px">
+              该示例依赖作者公开 kNN 训练输出，仅用于审计版本差异；不用于给出施肥推荐。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="artifacts">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">08 · REPRODUCIBILITY ARTIFACTS</div>
+            <h2>数据、Skill、代码与结果</h2>
+          </div>
+          <p>所有材料均保存在 digitalskill 仓库中，教师与同学可直接下载、检查与复跑。</p>
+        </div>
+        <div class="artifact-grid">
+          <a class="artifact" href="SKILL.md"><strong>SKILL.md</strong><span>自建养分分析 Skill 的定义与分析边界</span></a>
+          <a class="artifact" href="case-study/scripts/reproduce_potato_study.R"><strong>reproduce_potato_study.R</strong><span>独立预处理、复现统计与交互数据生成脚本</span></a>
+          <a class="artifact" href="case-study/data/pone.0230458.s001.csv"><strong>PLOS ONE S1 CSV</strong><span>真实原始数据，12,991 条叶片观测</span></a>
+          <a class="artifact" href="case-study/results/reproduction_checklist.csv"><strong>reproduction_checklist.csv</strong><span>逐项复现对照与版本差异记录</span></a>
+          <a class="artifact" href="case-study/results/analysis_manifest.txt"><strong>analysis_manifest.txt</strong><span>随机种子、置换次数、输入校验和版本</span></a>
+          <a class="artifact" href="case-study/results/sessionInfo.txt"><strong>sessionInfo.txt</strong><span>R 与全部 R 包版本记录</span></a>
+          <a class="artifact" href="case-study/WORKFLOW_LOG.md"><strong>工作流调用记录</strong><span>Skill 步骤、已用方法与不适用步骤</span></a>
+          <a class="artifact" href="case-study/README.md"><strong>案例说明</strong><span>复跑方法、数据来源、引用与目录说明</span></a>
+          <a class="artifact" href="case-study/results/high_yield_medians_post_outlier.csv"><strong>品种 CLR 中位数表</strong><span>离群点剔除后的 47 个品种中心</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>digitalskill · 真实文献数据复现 · soil-tree-nutrient-analysis</span>
+      <span>数据来源：PLOS ONE e0230458 支持文件 S1；作者代码许可：MIT</span>
+    </footer>
+
+    <script src="assets/case-study/data.js"></script>
+    <script src="assets/case-study/site.js"></script>
+  </body>
+</html>
